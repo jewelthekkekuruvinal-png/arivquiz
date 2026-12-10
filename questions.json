@@ -1,0 +1,845 @@
+{
+ "updated": "2026-12-10",
+ "questions": [
+  {
+   "id": "432cfdf76d",
+   "cat": "kerala",
+   "q": "Who was chosen for the 2026 Ezhuthachan Puraskaram?",
+   "o": [
+    "Maythil Radhakrishnan",
+    "K. G. Sankara Pillai",
+    "S. K. Vasanthan",
+    "M. Mukundan"
+   ],
+   "a": 0,
+   "e": "The writer received Kerala's top literary honour in Kozhikode on 28 November 2026.",
+   "d": "2026-11-01"
+  },
+  {
+   "id": "0252be72e7",
+   "cat": "kerala",
+   "q": "What cash prize does the Ezhuthachan Puraskaram carry (2026)?",
+   "o": [
+    "₹5 lakh",
+    "₹1 lakh",
+    "₹10 lakh",
+    "₹25 lakh"
+   ],
+   "a": 0,
+   "e": "It carries ₹5 lakh and a citation.",
+   "d": "2026-11-01"
+  },
+  {
+   "id": "b442cfc7d8",
+   "cat": "kerala",
+   "q": "Where was the 2026 Ezhuthachan award presented on 28 November?",
+   "o": [
+    "Kozhikode Town Hall",
+    "Tagore Theatre, Thiruvananthapuram",
+    "Durbar Hall, Kochi",
+    "Regional Theatre, Thrissur"
+   ],
+   "a": 0,
+   "e": "Maythil Radhakrishnan received it at Kozhikode Town Hall.",
+   "d": "2026-11-28"
+  },
+  {
+   "id": "4901b96325",
+   "cat": "kerala",
+   "q": "In August 2026 the President gave assent to rename the State of Kerala as:",
+   "o": [
+    "Keralam",
+    "Kerala Nadu",
+    "Malayalam",
+    "Malabar"
+   ],
+   "a": 0,
+   "e": "The Kerala (Alteration of Name) Bill, 2026 became law in August 2026.",
+   "d": "2026-08-18"
+  },
+  {
+   "id": "167a55e462",
+   "cat": "kerala",
+   "q": "Which Article of the Constitution covers changing a State's name, used for 'Keralam'?",
+   "o": [
+    "Article 3",
+    "Article 1",
+    "Article 356",
+    "Article 370"
+   ],
+   "a": 0,
+   "e": "Article 3 lets Parliament alter the names and boundaries of States.",
+   "d": "2026-08-18"
+  },
+  {
+   "id": "42cf5f8152",
+   "cat": "kerala",
+   "q": "Who was sworn in as Chief Minister on 18 May 2026?",
+   "o": [
+    "V. D. Satheesan",
+    "Ramesh Chennithala",
+    "K. C. Venugopal",
+    "Pinarayi Vijayan"
+   ],
+   "a": 0,
+   "e": "V. D. Satheesan heads the UDF government. He represents Paravur.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "880fb9c452",
+   "cat": "kerala",
+   "q": "Who is the Speaker of the current Kerala Legislative Assembly?",
+   "o": [
+    "Thiruvanchoor Radhakrishnan",
+    "Sunny Joseph",
+    "A. N. Shamseer",
+    "K. Muraleedharan"
+   ],
+   "a": 0,
+   "e": "Thiruvanchoor Radhakrishnan represents Kottayam.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "90e36e1bb1",
+   "cat": "kerala",
+   "q": "Who is the Leader of the Opposition in the Kerala Assembly formed in 2026?",
+   "o": [
+    "Pinarayi Vijayan",
+    "K. K. Shailaja",
+    "K. N. Balagopal",
+    "M. B. Rajesh"
+   ],
+   "a": 0,
+   "e": "The former Chief Minister leads the LDF opposition.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "aab694ba46",
+   "cat": "kerala",
+   "q": "Who got the Home portfolio in the Satheesan ministry?",
+   "o": [
+    "Ramesh Chennithala",
+    "P. K. Kunhalikutty",
+    "Sunny Joseph",
+    "Shibu Baby John"
+   ],
+   "a": 0,
+   "e": "Ramesh Chennithala (Haripad) holds Home and Vigilance.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "85d7a79da4",
+   "cat": "kerala",
+   "q": "Which minister was given Health and Family Welfare in 2026?",
+   "o": [
+    "K. Muraleedharan",
+    "Bindhu Krishna",
+    "M. Liju",
+    "Roji M. John"
+   ],
+   "a": 0,
+   "e": "K. Muraleedharan holds Health and Devaswom.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "def3a7efbf",
+   "cat": "kerala",
+   "q": "Who was given the Industries and IT portfolio in 2026?",
+   "o": [
+    "P. K. Kunhalikutty",
+    "P. C. Vishnunadh",
+    "Anoop Jacob",
+    "C. P. John"
+   ],
+   "a": 0,
+   "e": "P. K. Kunhalikutty (IUML) holds Industries and IT.",
+   "d": "2026-05-18"
+  },
+  {
+   "id": "2a2da6315d",
+   "cat": "kerala",
+   "q": "The 'Priyadarshini' scheme gives women and transgender persons:",
+   "o": [
+    "Free travel on KSRTC ordinary buses",
+    "Free electricity",
+    "A monthly cash pension",
+    "Free laptops"
+   ],
+   "a": 0,
+   "e": "Part of the Indira Guarantee programme.",
+   "d": "2026-06-15"
+  },
+  {
+   "id": "5dfd24c420",
+   "cat": "kerala",
+   "q": "When did the Priyadarshini free bus travel scheme begin?",
+   "o": [
+    "15 June 2026",
+    "1 November 2026",
+    "18 May 2026",
+    "15 August 2026"
+   ],
+   "a": 0,
+   "e": "Chief Minister V. D. Satheesan launched it on 15 June 2026.",
+   "d": "2026-06-15"
+  },
+  {
+   "id": "cd8882e2ee",
+   "cat": "kerala",
+   "q": "Kerala's new department inaugurated on 1 October 2026 is for the welfare of:",
+   "o": [
+    "Senior citizens",
+    "Migrant workers",
+    "Startups",
+    "Fishers"
+   ],
+   "a": 0,
+   "e": "It opened on the International Day of Older Persons.",
+   "d": "2026-10-01"
+  },
+  {
+   "id": "43035102ae",
+   "cat": "kerala",
+   "q": "What is the main aim of the 'Saral Keralam' plan?",
+   "o": [
+    "Faster approvals for investments",
+    "Free school meals",
+    "Waste-to-energy plants",
+    "Rural broadband"
+   ],
+   "a": 0,
+   "e": "SARAL: Simplified and Accelerated Regulatory Approval and Licences.",
+   "d": "2026-09-16"
+  },
+  {
+   "id": "1c1d0383dc",
+   "cat": "kerala",
+   "q": "Under 'Saral Keralam', rules in how many laws are to be amended?",
+   "o": [
+    "19",
+    "5",
+    "42",
+    "75"
+   ],
+   "a": 0,
+   "e": "The government announced changes to 19 laws.",
+   "d": "2026-09-16"
+  },
+  {
+   "id": "1466a7b9c7",
+   "cat": "kerala",
+   "q": "In September 2026 two additional NIA courts were approved for which district?",
+   "o": [
+    "Ernakulam",
+    "Kozhikode",
+    "Kannur",
+    "Palakkad"
+   ],
+   "a": 0,
+   "e": "The Centre bears the cost of the two Ernakulam courts.",
+   "d": "2026-09-16"
+  },
+  {
+   "id": "4522d31627",
+   "cat": "kerala",
+   "q": "Which city hosts the 65th Kerala State School Kalolsavam in January 2027?",
+   "o": [
+    "Kochi",
+    "Thrissur",
+    "Kollam",
+    "Kozhikode"
+   ],
+   "a": 0,
+   "e": "4–8 January 2027, with the main venue at Marine Drive.",
+   "d": "2026-11-20"
+  },
+  {
+   "id": "759c381499",
+   "cat": "kerala",
+   "q": "The new loach Mesonoemacheilus mannanorum is named after:",
+   "o": [
+    "The Mannan tribal community",
+    "Mannarkkad town",
+    "The Mannar river",
+    "Mannanthavady"
+   ],
+   "a": 0,
+   "e": "One of two loaches reported from the Periyar–Cardamom Hills in November 2026.",
+   "d": "2026-11-20"
+  },
+  {
+   "id": "3edbbfb15d",
+   "cat": "kerala",
+   "q": "The new fish Mesonoemacheilus sabariensis was found in streams of which river system?",
+   "o": [
+    "Pamba",
+    "Bharathapuzha",
+    "Chaliyar",
+    "Kabani"
+   ],
+   "a": 0,
+   "e": "It was found near Angamoozhi and is named after the Sabari Hills.",
+   "d": "2026-11-20"
+  },
+  {
+   "id": "059d20d245",
+   "cat": "india",
+   "q": "Which city hosted the BRICS Summit in September 2026?",
+   "o": [
+    "New Delhi",
+    "Mumbai",
+    "Hyderabad",
+    "Jaipur"
+   ],
+   "a": 0,
+   "e": "The New Delhi Declaration was adopted on 12 September 2026.",
+   "d": "2026-09-12"
+  },
+  {
+   "id": "53d18d6d5c",
+   "cat": "india",
+   "q": "India's rank in the medal table at the 2026 Asian Games was:",
+   "o": [
+    "4th",
+    "2nd",
+    "3rd",
+    "6th"
+   ],
+   "a": 0,
+   "e": "India finished behind China, Japan and South Korea.",
+   "d": "2026-10-04"
+  },
+  {
+   "id": "8995d28758",
+   "cat": "india",
+   "q": "How many medals did India win at the Aichi-Nagoya Asian Games?",
+   "o": [
+    "85",
+    "61",
+    "107",
+    "120"
+   ],
+   "a": 0,
+   "e": "21 gold, 27 silver and 37 bronze.",
+   "d": "2026-10-04"
+  },
+  {
+   "id": "2010dc6ec6",
+   "cat": "india",
+   "q": "How many GOLD medals did India win at the 2026 Asian Games?",
+   "o": [
+    "21",
+    "15",
+    "28",
+    "38"
+   ],
+   "a": 0,
+   "e": "India edged Uzbekistan for 4th place on silver medals.",
+   "d": "2026-10-04"
+  },
+  {
+   "id": "dbc6182987",
+   "cat": "india",
+   "q": "Which film won the Golden Peacock at the 57th IFFI?",
+   "o": [
+    "Aquí",
+    "The Meltdown",
+    "Visitation",
+    "The River Train"
+   ],
+   "a": 0,
+   "e": "Directed by Tiago Guedes. IFFI was held in Goa, 20–28 November 2026.",
+   "d": "2026-11-28"
+  },
+  {
+   "id": "822485c71d",
+   "cat": "india",
+   "q": "Who won Best Actor (Male) at IFFI 2026?",
+   "o": [
+    "Rishab Shetty",
+    "Mammootty",
+    "Fahadh Faasil",
+    "Vikrant Massey"
+   ],
+   "a": 0,
+   "e": "He won for 'Kantara: A Legend – Chapter 1'.",
+   "d": "2026-11-28"
+  },
+  {
+   "id": "279715b35c",
+   "cat": "india",
+   "q": "India won the 2026 Women's Asian Champions Trophy (hockey) by beating:",
+   "o": [
+    "China",
+    "Japan",
+    "Malaysia",
+    "South Korea"
+   ],
+   "a": 0,
+   "e": "India won 3–1 in Bhopal for a record fourth title.",
+   "d": "2026-11-28"
+  },
+  {
+   "id": "f8f243ca3f",
+   "cat": "india",
+   "q": "India's real GDP growth in Q2 of FY 2026-27 was:",
+   "o": [
+    "7.9%",
+    "5.4%",
+    "6.3%",
+    "9.1%"
+   ],
+   "a": 0,
+   "e": "Released by the NSO on 30 November 2026.",
+   "d": "2026-11-30"
+  },
+  {
+   "id": "60a0588192",
+   "cat": "india",
+   "q": "RAPP Unit-8, which reached first criticality in November 2026, is in:",
+   "o": [
+    "Rajasthan",
+    "Gujarat",
+    "Tamil Nadu",
+    "Karnataka"
+   ],
+   "a": 0,
+   "e": "An indigenous 700 MWe reactor at Rawatbhata.",
+   "d": "2026-11-30"
+  },
+  {
+   "id": "3ceb2c414d",
+   "cat": "india",
+   "q": "The 25th IORA Council of Ministers (November 2026) was held in:",
+   "o": [
+    "New Delhi",
+    "Colombo",
+    "Port Louis",
+    "Kochi"
+   ],
+   "a": 0,
+   "e": "IORA is the Indian Ocean Rim Association; India chairs it for 2025–27.",
+   "d": "2026-11-27"
+  },
+  {
+   "id": "ca6df17a05",
+   "cat": "india",
+   "q": "Which ancient Buddhist site became a UNESCO World Heritage Site in July 2026?",
+   "o": [
+    "Sarnath",
+    "Sanchi",
+    "Bodh Gaya",
+    "Nalanda"
+   ],
+   "a": 0,
+   "e": "Sarnath is where the Buddha gave his first sermon.",
+   "d": "2026-07-25"
+  },
+  {
+   "id": "40c2f8fa9f",
+   "cat": "india",
+   "q": "The VB-G RAM G law, in force from 1 July 2026, replaced:",
+   "o": [
+    "MGNREGA",
+    "The Food Security Act",
+    "The RTI Act",
+    "PM-KISAN"
+   ],
+   "a": 0,
+   "e": "It is the new rural employment guarantee framework.",
+   "d": "2026-07-01"
+  },
+  {
+   "id": "3e1960ce1a",
+   "cat": "india",
+   "q": "Alluri Sitarama Raju International Airport at Bhogapuram is in:",
+   "o": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Odisha",
+    "Tamil Nadu"
+   ],
+   "a": 0,
+   "e": "Inaugurated by the Prime Minister on 1 August 2026.",
+   "d": "2026-08-01"
+  },
+  {
+   "id": "ea5da855c6",
+   "cat": "india",
+   "q": "Who replaced Dharmendra Pradhan as Union Education Minister in July 2026?",
+   "o": [
+    "Pralhad Joshi",
+    "Jyotiraditya Scindia",
+    "Bhupender Yadav",
+    "Annpurna Devi"
+   ],
+   "a": 0,
+   "e": "The change followed Pradhan's resignation on 25 July 2026.",
+   "d": "2026-07-25"
+  },
+  {
+   "id": "ac373b10d3",
+   "cat": "india",
+   "q": "The 1996 Ganges water-sharing treaty, due to expire in December 2026, is between India and:",
+   "o": [
+    "Bangladesh",
+    "Nepal",
+    "Pakistan",
+    "Bhutan"
+   ],
+   "a": 0,
+   "e": "The treaty runs out on 12 December 2026.",
+   "d": "2026-12-09"
+  },
+  {
+   "id": "f3d18e53fb",
+   "cat": "india",
+   "q": "NAVYA 2.0, launched in November 2026, mainly targets which age group?",
+   "o": [
+    "16–25 years",
+    "6–14 years",
+    "35–50 years",
+    "Above 60"
+   ],
+   "a": 0,
+   "e": "A skilling initiative of the WCD and Skill Development ministries.",
+   "d": "2026-11-28"
+  },
+  {
+   "id": "a02fcafe75",
+   "cat": "india",
+   "q": "'Guardians of the Republic', a museum on Chief Justices of India, opened in:",
+   "o": [
+    "Sonipat",
+    "Prayagraj",
+    "New Delhi",
+    "Bengaluru"
+   ],
+   "a": 0,
+   "e": "It is at O.P. Jindal Global University, Haryana.",
+   "d": "2026-11-25"
+  },
+  {
+   "id": "c6802cb7b7",
+   "cat": "india",
+   "q": "HAL's ₹650 crore contract of December 2026 is to upgrade which Coast Guard aircraft?",
+   "o": [
+    "Dornier",
+    "Tejas",
+    "Sukhoi-30",
+    "Chinook"
+   ],
+   "a": 0,
+   "e": "The contract covers 32 Dornier aircraft.",
+   "d": "2026-12-09"
+  },
+  {
+   "id": "c917f2588a",
+   "cat": "india",
+   "q": "Which company topped the Hurun India Self-Made 500 list 2026?",
+   "o": [
+    "Eternal",
+    "Infosys",
+    "Zerodha",
+    "Flipkart"
+   ],
+   "a": 0,
+   "e": "Eternal was co-founded by Deepinder Goyal.",
+   "d": "2026-12-08"
+  },
+  {
+   "id": "cd72645c85",
+   "cat": "india",
+   "q": "Who became the first woman Director General of the Geological Survey of India?",
+   "o": [
+    "Varsha Ashok Aglawe",
+    "Tessy Thomas",
+    "Nigar Shaji",
+    "Ritu Karidhal"
+   ],
+   "a": 0,
+   "e": "She became the 54th Director General in July 2026.",
+   "d": "2026-07-31"
+  },
+  {
+   "id": "273fbe496d",
+   "cat": "world",
+   "q": "Who won the 2026 FIFA World Cup?",
+   "o": [
+    "Spain",
+    "Argentina",
+    "France",
+    "Brazil"
+   ],
+   "a": 0,
+   "e": "Spain beat Argentina 1–0 in extra time.",
+   "d": "2026-07-19"
+  },
+  {
+   "id": "9644588218",
+   "cat": "world",
+   "q": "Who received the 2026 Nobel Peace Prize?",
+   "o": [
+    "Navi Pillay",
+    "António Guterres",
+    "Greta Thunberg",
+    "Volodymyr Zelenskyy"
+   ],
+   "a": 0,
+   "e": "The South African jurist was honoured for her legal work.",
+   "d": "2026-10-09"
+  },
+  {
+   "id": "f601246f0c",
+   "cat": "world",
+   "q": "The 2026 Nobel Prize in Literature went to:",
+   "o": [
+    "Anne Carson",
+    "Han Kang",
+    "Haruki Murakami",
+    "Salman Rushdie"
+   ],
+   "a": 0,
+   "e": "The Canadian writer blends poetry, prose and translation.",
+   "d": "2026-10-08"
+  },
+  {
+   "id": "7a8ce95158",
+   "cat": "world",
+   "q": "The 2026 Nobel Prize in Physics honoured Francis Halzen for work on:",
+   "o": [
+    "Neutrinos",
+    "Black holes",
+    "Quantum computers",
+    "Lasers"
+   ],
+   "a": 0,
+   "e": "He proposed using South Pole ice as a detector (IceCube).",
+   "d": "2026-10-06"
+  },
+  {
+   "id": "1b85dcae1b",
+   "cat": "world",
+   "q": "The 2026 Nobel Prize in Medicine was for discoveries in:",
+   "o": [
+    "Optogenetics",
+    "mRNA vaccines",
+    "microRNA",
+    "Gene editing"
+   ],
+   "a": 0,
+   "e": "Optogenetics uses light to control nerve cells.",
+   "d": "2026-10-05"
+  },
+  {
+   "id": "6ef3879561",
+   "cat": "world",
+   "q": "The 2026 Chemistry Nobel (Kagan and Soai) concerns:",
+   "o": [
+    "How one molecular 'handedness' can dominate",
+    "New battery metals",
+    "Protein folding",
+    "Plastic recycling"
+   ],
+   "a": 0,
+   "e": "This property is called homochirality.",
+   "d": "2026-10-07"
+  },
+  {
+   "id": "e20d576bd3",
+   "cat": "world",
+   "q": "Who shared the 2026 Economics Nobel with Robert E. Hall?",
+   "o": [
+    "Michael Woodford",
+    "Claudia Goldin",
+    "Daron Acemoglu",
+    "Joel Mokyr"
+   ],
+   "a": 0,
+   "e": "Honoured for macroeconomic models used in stabilisation policy.",
+   "d": "2026-10-12"
+  },
+  {
+   "id": "a621fb980f",
+   "cat": "world",
+   "q": "Who became UK Prime Minister in July 2026?",
+   "o": [
+    "Andy Burnham",
+    "Wes Streeting",
+    "Rishi Sunak",
+    "Angela Rayner"
+   ],
+   "a": 0,
+   "e": "He replaced Keir Starmer on 20 July 2026.",
+   "d": "2026-07-20"
+  },
+  {
+   "id": "36cf646fae",
+   "cat": "world",
+   "q": "Who won Brazil's 2026 presidential runoff?",
+   "o": [
+    "Lula da Silva",
+    "Flávio Bolsonaro",
+    "Jair Bolsonaro",
+    "Fernando Haddad"
+   ],
+   "a": 0,
+   "e": "Lula defeated Flávio Bolsonaro on 25 October.",
+   "d": "2026-10-25"
+  },
+  {
+   "id": "87aab59005",
+   "cat": "world",
+   "q": "Who became King of Norway in August 2026?",
+   "o": [
+    "Haakon VIII",
+    "Harald VI",
+    "Olav VI",
+    "Magnus VIII"
+   ],
+   "a": 0,
+   "e": "He succeeded Harald V.",
+   "d": "2026-08-28"
+  },
+  {
+   "id": "a78d8ad448",
+   "cat": "world",
+   "q": "The COP31 climate summit (November 2026) was held in:",
+   "o": [
+    "Antalya, Türkiye",
+    "Belém, Brazil",
+    "Adelaide, Australia",
+    "Bonn, Germany"
+   ],
+   "a": 0,
+   "e": "Türkiye hosted, with Australia sharing the presidency.",
+   "d": "2026-11-22"
+  },
+  {
+   "id": "51cda1e228",
+   "cat": "world",
+   "q": "How did COP31 end?",
+   "o": [
+    "Without an overall climate pact",
+    "With a fossil fuel ban",
+    "With a new treaty signed",
+    "It was cancelled"
+   ],
+   "a": 0,
+   "e": "Talks stayed divided over fossil fuels, though some decisions passed.",
+   "d": "2026-11-22"
+  },
+  {
+   "id": "1630ef9bda",
+   "cat": "world",
+   "q": "Who became Formula One's youngest drivers' champion in 2026?",
+   "o": [
+    "Kimi Antonelli",
+    "Oscar Piastri",
+    "Lando Norris",
+    "George Russell"
+   ],
+   "a": 0,
+   "e": "Antonelli won the title at age 20.",
+   "d": "2026-11-01"
+  },
+  {
+   "id": "a399a8653b",
+   "cat": "world",
+   "q": "Who won the men's Ballon d'Or in 2026?",
+   "o": [
+    "Harry Kane",
+    "Lamine Yamal",
+    "Kylian Mbappé",
+    "Lionel Messi"
+   ],
+   "a": 0,
+   "e": "It was Kane's first Ballon d'Or.",
+   "d": "2026-10-26"
+  },
+  {
+   "id": "29c559a614",
+   "cat": "world",
+   "q": "Which team won the 2026 Women's T20 World Cup?",
+   "o": [
+    "Australia",
+    "England",
+    "India",
+    "New Zealand"
+   ],
+   "a": 0,
+   "e": "Australia beat England for its seventh title.",
+   "d": "2026-07-05"
+  },
+  {
+   "id": "4599b7ca49",
+   "cat": "world",
+   "q": "Who won the 2026 Wimbledon men's singles title?",
+   "o": [
+    "Jannik Sinner",
+    "Alexander Zverev",
+    "Carlos Alcaraz",
+    "Novak Djokovic"
+   ],
+   "a": 0,
+   "e": "Sinner defended his title against Zverev.",
+   "d": "2026-07-12"
+  },
+  {
+   "id": "706d5cb316",
+   "cat": "world",
+   "q": "Who won the 2026 US Open women's singles?",
+   "o": [
+    "Elena Rybakina",
+    "Aryna Sabalenka",
+    "Iga Świątek",
+    "Coco Gauff"
+   ],
+   "a": 0,
+   "e": "Rybakina won on 12 September.",
+   "d": "2026-09-12"
+  },
+  {
+   "id": "1e967d9e8e",
+   "cat": "world",
+   "q": "After the November 2026 US midterms, who won control of Congress?",
+   "o": [
+    "Democrats won both chambers",
+    "Republicans won both chambers",
+    "Democrats won only the Senate",
+    "Republicans won only the House"
+   ],
+   "a": 0,
+   "e": "Democrats won the Senate and the House.",
+   "d": "2026-11-03"
+  },
+  {
+   "id": "b487d43ec2",
+   "cat": "world",
+   "q": "Which spacecraft became the first to be one light-day from Earth (November 2026)?",
+   "o": [
+    "Voyager 1",
+    "Voyager 2",
+    "New Horizons",
+    "Pioneer 10"
+   ],
+   "a": 0,
+   "e": "Launched in 1977, it reached the mark on 18 November.",
+   "d": "2026-11-18"
+  },
+  {
+   "id": "42327dd440",
+   "cat": "world",
+   "q": "First images from which telescope were released on 7 December 2026?",
+   "o": [
+    "Nancy Grace Roman",
+    "James Webb",
+    "Hubble",
+    "Euclid"
+   ],
+   "a": 0,
+   "e": "NASA's Roman Space Telescope surveys wide areas of sky.",
+   "d": "2026-12-07"
+  }
+ ]
+}
