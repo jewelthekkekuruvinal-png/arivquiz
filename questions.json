@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -840,6 +840,216 @@
    "a": 0,
    "e": "NASA's Roman Space Telescope surveys wide areas of sky.",
    "d": "2026-12-07"
+  },
+  {
+   "id": "e6764f26a7",
+   "cat": "kerala",
+   "q": "In December 2026, which filmmaker was chosen for the Lifetime Achievement Award at the 31st International Film Festival of Keralam (IFFK)?",
+   "o": [
+    "Mohsen Makhmalbaf",
+    "Shahrbanoo Sadat",
+    "Asghar Farhadi",
+    "Majid Majidi"
+   ],
+   "a": 0,
+   "e": "Iranian filmmaker Mohsen Makhmalbaf was selected for the Lifetime Achievement Award at the 31st IFFK.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "222c5f52f8",
+   "cat": "kerala",
+   "q": "Who was selected for the Spirit of Cinema Award at the 31st International Film Festival of Keralam (IFFK) in December 2026?",
+   "o": [
+    "Samira Makhmalbaf",
+    "Shahrbanoo Sadat",
+    "Haifaa al-Mansour",
+    "Rakhshan Bani-Etemad"
+   ],
+   "a": 1,
+   "e": "Afghan director Shahrbanoo Sadat was chosen for the Spirit of Cinema Award at the 31st IFFK.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "5f7ec0a7ea",
+   "cat": "kerala",
+   "q": "In December 2026, who was chosen to receive the VISWAS lifetime achievement award in recognition of contributions to the legal field and victim rehabilitation?",
+   "o": [
+    "Mohamed Mustaque",
+    "Chettur Sankaran Nair",
+    "Sreekumar Menon",
+    "Mahendra P. Lama"
+   ],
+   "a": 1,
+   "e": "Former CAT chairman and Kerala HC judge Chettur Sankaran Nair was selected for the VISWAS lifetime achievement award.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "5d414c2375",
+   "cat": "kerala",
+   "q": "In December 2026, which district of Kerala hosted the Mountain Ecology Congress-2026?",
+   "o": [
+    "Idukki",
+    "Palakkad",
+    "Pathanamthitta",
+    "Wayanad"
+   ],
+   "a": 3,
+   "e": "The Mountain Ecology Congress-2026 was held in Wayanad, where economist Mahendra P. Lama spoke on challenges faced by mountain communities.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "80a0d7e13a",
+   "cat": "kerala",
+   "q": "In December 2026, which State Assembly became the first in India to reject the ratification of the Constitution (132nd Amendment) Bill, 2026?",
+   "o": [
+    "Keralam",
+    "Tamil Nadu",
+    "Karnataka",
+    "Telangana"
+   ],
+   "a": 0,
+   "e": "The Keralam Assembly became the first legislature in the country to pass a resolution rejecting the ratification of the Constitution (132nd Amendment) Bill, 2026.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "3ac72830f9",
+   "cat": "india",
+   "q": "In December 2026, India elevated its bilateral relations to a strategic partnership and signed seven agreements, including in nuclear energy and defence, with which country?",
+   "o": [
+    "Czech Republic",
+    "Austria",
+    "Poland",
+    "Slovakia"
+   ],
+   "a": 0,
+   "e": "India and the Czech Republic elevated ties to a strategic partnership and signed seven agreements in December 2026.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "66ea4089a3",
+   "cat": "india",
+   "q": "Under the Maharashtra Competitive Examination (Prevention of Unfair Means) Amendment Bill passed in December 2026, what is the minimum fine proposed for those involved in organised question paper leaks?",
+   "o": [
+    "₹5 crore",
+    "₹10 crore",
+    "₹1 crore",
+    "₹20 crore"
+   ],
+   "a": 1,
+   "e": "The amendment bill proposes a minimum ₹10 crore fine and up to 10 years' imprisonment for organised question paper leaks.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "fb45f40912",
+   "cat": "india",
+   "q": "Who was congratulated by Prime Minister Narendra Modi in December 2026 upon taking office as the new Prime Minister of Israel?",
+   "o": [
+    "Naftali Bennett",
+    "Yair Lapid",
+    "Eisenkot",
+    "Yoav Gallant"
+   ],
+   "a": 2,
+   "e": "Prime Minister Narendra Modi congratulated Israel's new Prime Minister Eisenkot in December 2026.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "d6910f3f94",
+   "cat": "india",
+   "q": "In December 2026, the Kerala government considered a proposal to develop a tourism circuit around the rocky island of Velliyamkallu, which is situated off the coast of:",
+   "o": [
+    "Kovalam Beach",
+    "Cherai Beach",
+    "Muzhappilangad Beach",
+    "Vadakara Sand Banks Beach"
+   ],
+   "a": 3,
+   "e": "Velliyamkallu is a rocky island located 10.79 km from the Vadakara Sand Banks Beach in Kerala.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "66e7250146",
+   "cat": "india",
+   "q": "At which flagship international summit held in December 2026 did Telangana attract investment commitments worth ₹9.70 lakh crore through 304 agreements?",
+   "o": [
+    "Invest Telangana Global Summit",
+    "Vibrant Telangana Conclave",
+    "Telangana Global Business Forum",
+    "Telangana Industrial Summit"
+   ],
+   "a": 0,
+   "e": "Telangana secured investment commitments worth ₹9.70 lakh crore through 304 agreements at the Invest Telangana Global Summit.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "62982df67c",
+   "cat": "world",
+   "q": "Who was named TIME magazine's Person of the Year for 2026?",
+   "o": [
+    "Jensen Huang",
+    "Dario Amodei",
+    "Sam Jacobs",
+    "Sundar Pichai"
+   ],
+   "a": 1,
+   "e": "TIME magazine selected Anthropic CEO Dario Amodei as its Person of the Year for 2026.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "a6ebcd4df4",
+   "cat": "world",
+   "q": "In December 2026, who took oath as the new Prime Minister of Israel after the parliament approved his government, ousting Benjamin Netanyahu?",
+   "o": [
+    "Yair Lapid",
+    "Benny Gantz",
+    "Gadi Eisenkot",
+    "Yoav Gallant"
+   ],
+   "a": 2,
+   "e": "Gadi Eisenkot was sworn in as Israel's Prime Minister after parliament voted 58-50 in favour of his coalition government.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "242baec64c",
+   "cat": "world",
+   "q": "In December 2026, which Indian information technology company signed an agreement with the Sri Lankan government to implement its Unique Digital Identity project?",
+   "o": [
+    "Infosys",
+    "Tata Consultancy Services",
+    "Wipro",
+    "Tech Mahindra"
+   ],
+   "a": 0,
+   "e": "Infosys signed an agreement with Sri Lanka to implement its Unique Digital Identity project covering around 17.5 million citizens.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "98e5b5edd8",
+   "cat": "world",
+   "q": "In December 2026, the United Kingdom announced its first-ever blanket visa ban on all visitors from which country due to its refusal to accept deportations?",
+   "o": [
+    "Iran",
+    "Eritrea",
+    "Yemen",
+    "Afghanistan"
+   ],
+   "a": 1,
+   "e": "UK Interior Minister Shabana Mahmood introduced the country's first blanket visa ban on all visitors from Eritrea.",
+   "d": "2026-12-11"
+  },
+  {
+   "id": "86e4e881e3",
+   "cat": "world",
+   "q": "In December 2026, India elevated its bilateral ties to a strategic partnership and set a five-year goal to triple bilateral trade with which country?",
+   "o": [
+    "Canada",
+    "Czech Republic",
+    "Belgium",
+    "Austria"
+   ],
+   "a": 1,
+   "e": "India and the Czech Republic elevated their ties to a strategic partnership and signed seven cooperation agreements.",
+   "d": "2026-12-11"
   }
  ]
 }
