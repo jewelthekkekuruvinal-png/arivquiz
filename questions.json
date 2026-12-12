@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1050,6 +1050,174 @@
    "a": 1,
    "e": "India and the Czech Republic elevated their ties to a strategic partnership and signed seven cooperation agreements.",
    "d": "2026-12-11"
+  },
+  {
+   "id": "4d60384611",
+   "cat": "kerala",
+   "q": "In December 2026, what was the primary objective of 'Operation Paithal' conducted by the Fisheries Department in Kerala?",
+   "o": [
+    "Promoting deep-sea cage aquaculture",
+    "Curbing the illegal catching of juvenile fish",
+    "Cleaning up coastal marine plastic debris",
+    "Registering traditional country fishing crafts"
+   ],
+   "a": 1,
+   "e": "'Operation Paithal' was stepped up across Kerala as a crackdown to curb the illegal fishing of juvenile fish.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "4f5a5af07c",
+   "cat": "kerala",
+   "q": "What is the name of the FOSS-based open-source digital atlas launched in December 2026 to map all schools across Kerala?",
+   "o": [
+    "KITE Maps",
+    "Vidyashree Geo",
+    "SchoolScape Kerala",
+    "Samagra Bhoomi"
+   ],
+   "a": 0,
+   "e": "KITE Maps, built on a FOSS platform, was launched to map all schools in Kerala on an open-source digital atlas.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "b27271f3f1",
+   "cat": "kerala",
+   "q": "In December 2026, which hill station in Kerala hosted the second edition of the 'Theyila' literary festival?",
+   "o": [
+    "Wayanad",
+    "Vagamon",
+    "Munnar",
+    "Ponmudi"
+   ],
+   "a": 2,
+   "e": "The second edition of the Theyila literary festival was organised in Munnar to bring together writers from and about the high ranges.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "d37d81a22f",
+   "cat": "kerala",
+   "q": "Who was scheduled to deliver the Prof. M.S. Valiathan Memorial Lecture organised by KSCSTE and SCTIMST in December 2026?",
+   "o": [
+    "K. Radhakrishnan",
+    "V. K. Saraswat",
+    "G. Madhavan Nair",
+    "Ajay K. Sood"
+   ],
+   "a": 3,
+   "e": "Ajay K. Sood was scheduled to deliver the commemorative Prof. M.S. Valiathan Memorial Lecture.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "5ef871e9e7",
+   "cat": "kerala",
+   "q": "In December 2026, a new species belonging to which plant genus—commonly known in Malayalam as 'kozhippoovan cheera' (cockscomb)—was reported discovered in India after 177 years?",
+   "o": [
+    "Amaranthus",
+    "Celosia",
+    "Impatiens",
+    "Crotalaria"
+   ],
+   "a": 1,
+   "e": "A new species of the genus Celosia, commonly known as cockscomb or kozhippoovan cheera, was discovered in India after 177 years.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "a2d99d3cad",
+   "cat": "india",
+   "q": "At the 'Vikash Manthan 2.0' event in December 2026, Chief Minister Mohan Charan Majhi set a target for Odisha to become a $500-billion economy by which year?",
+   "o": [
+    "2030",
+    "2036",
+    "2040",
+    "2047"
+   ],
+   "a": 1,
+   "e": "Chief Minister Mohan Charan Majhi outlined a vision for Odisha to become a $500-billion economy by 2036 during 'Vikash Manthan 2.0' in December 2026.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "cf856fe60e",
+   "cat": "india",
+   "q": "In December 2026, which foreign university opened its campus in Chennai, Tamil Nadu?",
+   "o": [
+    "University of Western Australia",
+    "University of Melbourne",
+    "Deakin University",
+    "University of Sydney"
+   ],
+   "a": 0,
+   "e": "The University of Western Australia opened a campus at One National Park on Velachery Main Road in Chennai in December 2026.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "566cfabf36",
+   "cat": "india",
+   "q": "Under the Cow Protection Bill passed by the Karnataka Legislature in December 2026, farmers are permitted to sell bull, bullock, and buffalo older than:",
+   "o": [
+    "10 years",
+    "12 years",
+    "13 years",
+    "15 years"
+   ],
+   "a": 2,
+   "e": "The Karnataka Legislature passed the Cow Protection Bill, which permits the sale of bull, bullock, and buffalo that are older than 13 years.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "7d62ddb643",
+   "cat": "world",
+   "q": "In December 2026, which island nation was struck by Cyclone Kaani, marking the first time it was hit by a cyclone in 150 years?",
+   "o": [
+    "Mauritius",
+    "Maldives",
+    "Seychelles",
+    "Madagascar"
+   ],
+   "a": 1,
+   "e": "In December 2026, Cyclone Kaani entered the Maldives, prompting President Mohamed Muizzu to declare a national state of disaster, marking the first cyclone to hit the archipelago in 150 years.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "9c2752dd79",
+   "cat": "world",
+   "q": "Following the passing of 117-year-old Ethel Caterham in December 2026, who became the world's oldest living person?",
+   "o": [
+    "Tomiko Itooka",
+    "Inah Canabarro Lucas",
+    "Naomi Whitehead",
+    "Elizabeth Francis"
+   ],
+   "a": 2,
+   "e": "With Ethel Caterham's death at 117, 116-year-old Naomi Whitehead of Pennsylvania became the world's oldest person and the first American to hold the title in a decade.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "a86ed14b93",
+   "cat": "world",
+   "q": "In December 2026, who was slated to become the first female finance minister of Israel in the newly formed government led by Gadi Eisenkot?",
+   "o": [
+    "Liran Avisar Ben Horin",
+    "Ayelet Shaked",
+    "Tzipi Livni",
+    "Miri Regev"
+   ],
+   "a": 0,
+   "e": "In Gadi Eisenkot's 38th Israeli government formed in December 2026, Liran Avisar Ben Horin was slated to become the country's first female finance minister.",
+   "d": "2026-12-12"
+  },
+  {
+   "id": "a6822fe247",
+   "cat": "world",
+   "q": "In December 2026, India held the 5th meeting of the Joint Defence Cooperation Committee (JDCC) in New Delhi with which country?",
+   "o": [
+    "Tanzania",
+    "Nigeria",
+    "South Africa",
+    "Kenya"
+   ],
+   "a": 3,
+   "e": "The 5th meeting of the India–Kenya Joint Defence Cooperation Committee (JDCC) was held in New Delhi on December 10–11, 2026, to review defence cooperation and industrial partnerships.",
+   "d": "2026-12-12"
   }
  ]
 }
