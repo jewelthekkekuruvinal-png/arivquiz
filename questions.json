@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1218,6 +1218,174 @@
    "a": 3,
    "e": "The 5th meeting of the India–Kenya Joint Defence Cooperation Committee (JDCC) was held in New Delhi on December 10–11, 2026, to review defence cooperation and industrial partnerships.",
    "d": "2026-12-12"
+  },
+  {
+   "id": "5035b13311",
+   "cat": "kerala",
+   "q": "In December 2026, who was reported as the first Malayali woman to be part of the Indian football team for an international event in Mexico?",
+   "o": [
+    "Sree Lakshmi",
+    "P.T. Usha",
+    "Anju Bobby George",
+    "Maymol Rocky"
+   ],
+   "a": 0,
+   "e": "Sree Lakshmi, hailing from Mundamveli, became the first Malayali woman to be part of the Indian team in this international football event.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "fffbbdc090",
+   "cat": "kerala",
+   "q": "According to projections from the Economic Review 2025 cited by the 7th State Finance Commission in December 2026, what percentage of Keralam's population is expected to be urban by 2036?",
+   "o": [
+    "About 96%",
+    "About 82%",
+    "About 75%",
+    "About 60%"
+   ],
+   "a": 0,
+   "e": "Projections cited from the Economic Review 2025 suggest that by 2036, about 96% of Kerala's population may be urban.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "bbf8259b86",
+   "cat": "kerala",
+   "q": "Who was scheduled to deliver the V.R. Krishna Iyer Memorial Law Lecture organised by the Sarada Krishna Satgamaya Foundation for Law and Justice in December 2026?",
+   "o": [
+    "Justice Nagarathna",
+    "Justice Hima Kohli",
+    "Justice B.R. Gavai",
+    "Justice Sanjiv Khanna"
+   ],
+   "a": 0,
+   "e": "Justice Nagarathna was scheduled to deliver the lecture on 'The Legal and Constitutional Philosophy of Justice V.R. Krishna Iyer' on December 21.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "1c27d5a635",
+   "cat": "kerala",
+   "q": "In December 2026, which town was announced as the venue for the Wayanad Literature Festival?",
+   "o": [
+    "Mananthavady",
+    "Sulthan Bathery",
+    "Kalpetta",
+    "Meppadi"
+   ],
+   "a": 0,
+   "e": "The Wayanad Literature Festival was scheduled to be held from December 19 to 23 at Mananthavady in Wayanad.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "e17a6437c4",
+   "cat": "india",
+   "q": "In December 2026, which State Legislative Assembly passed a resolution to rename the State as 'Paschimbanga' across Bengali, English, and Hindi?",
+   "o": [
+    "Tripura",
+    "West Bengal",
+    "Assam",
+    "Odisha"
+   ],
+   "a": 1,
+   "e": "The West Bengal Legislative Assembly passed a resolution on December 10, 2026, to rename the State Paschimbanga in Bengali, English, and Hindi.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "b70f1a28f3",
+   "cat": "india",
+   "q": "During Prime Minister Narendra Modi's visit to Ottawa in December 2026, India announced the closure of trade negotiations for a Comprehensive Economic Partnership Agreement (CEPA) with which country?",
+   "o": [
+    "Australia",
+    "Canada",
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "a": 1,
+   "e": "India and Canada announced the closure of negotiations for the CEPA during Prime Minister Narendra Modi's bilateral visit to Ottawa.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "6a0827f1ae",
+   "cat": "india",
+   "q": "Which state inaugurated its first critical care unit for rescued horses and mules in December 2026?",
+   "o": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Rajasthan",
+    "Sikkim"
+   ],
+   "a": 0,
+   "e": "Uttarakhand inaugurated its first critical care unit dedicated to rescued horses and mules in December 2026.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "5608721126",
+   "cat": "india",
+   "q": "In December 2026, the Haryana Legislative Assembly ratified which Constitutional Amendment Bill concerning delimitation?",
+   "o": [
+    "The Constitution (128th Amendment) Bill, 2026",
+    "The Constitution (130th Amendment) Bill, 2026",
+    "The Constitution (132nd Amendment) Bill, 2026",
+    "The Constitution (134th Amendment) Bill, 2026"
+   ],
+   "a": 2,
+   "e": "The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, was ratified by the Haryana Assembly on December 11, 2026.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "cf2f3145c7",
+   "cat": "world",
+   "q": "In December 2026, India announced the conclusion of negotiations for a Comprehensive Economic Partnership Agreement (CEPA) during Prime Minister Narendra Modi's bilateral visit to which country?",
+   "o": [
+    "Canada",
+    "Australia",
+    "United Kingdom",
+    "Germany"
+   ],
+   "a": 0,
+   "e": "India and Canada announced the closure of negotiations for the CEPA during PM Modi's visit to Ottawa for talks with Canadian PM Mark Carney.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "aa1ddc5966",
+   "cat": "world",
+   "q": "In December 2026, which streaming platform secured exclusive rights to broadcast the men's 2030 and 2034 FIFA World Cups in the United States?",
+   "o": [
+    "Amazon Prime Video",
+    "Apple TV+",
+    "Netflix",
+    "Disney+"
+   ],
+   "a": 2,
+   "e": "Netflix won exclusive rights to broadcast the men's 2030 and 2034 FIFA World Cups in the United States.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "406fc8a0bb",
+   "cat": "world",
+   "q": "In December 2026, Bart De Wever tendered his resignation as Prime Minister of which country after failing to resolve a budget deadlock?",
+   "o": [
+    "Netherlands",
+    "Belgium",
+    "Austria",
+    "Luxembourg"
+   ],
+   "a": 1,
+   "e": "Belgium's Royal Palace announced the resignation of Prime Minister Bart De Wever in December 2026 following an ongoing budget deadlock.",
+   "d": "2026-12-13"
+  },
+  {
+   "id": "6108267c9f",
+   "cat": "world",
+   "q": "In December 2026, a bilateral hackathon between India and Canada was organized to develop artificial intelligence (AI)-based solutions for which sector?",
+   "o": [
+    "Agriculture",
+    "Cybersecurity",
+    "Healthcare",
+    "Urban transport"
+   ],
+   "a": 2,
+   "e": "The Canada-India hackathon brought together 40 young innovators to develop AI-based solutions addressing shared healthcare challenges.",
+   "d": "2026-12-13"
   }
  ]
 }
