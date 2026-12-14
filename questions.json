@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1386,6 +1386,188 @@
    "a": 2,
    "e": "The Canada-India hackathon brought together 40 young innovators to develop AI-based solutions addressing shared healthcare challenges.",
    "d": "2026-12-13"
+  },
+  {
+   "id": "b16a23905c",
+   "cat": "kerala",
+   "q": "Who became the first person from the Kattunayakan tribal community to enrol as an advocate with the Bar Council of Kerala in December 2026?",
+   "o": [
+    "K.K. Radhika",
+    "K.R. Meenakshi",
+    "M.V. Santha",
+    "P.K. Bindu"
+   ],
+   "a": 0,
+   "e": "K.K. Radhika became the first lawyer from the Kattunayakan tribe to enrol with the Bar Council of Kerala.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "19e9d022c2",
+   "cat": "kerala",
+   "q": "In December 2026, an AI-based dynamic bus scheduling system named 'BusTIME' was proposed to revamp decades-old schedules and rationalise bus operations in which city?",
+   "o": [
+    "Kozhikode",
+    "Kochi",
+    "Thiruvananthapuram",
+    "Kollam"
+   ],
+   "a": 1,
+   "e": "Bus Transit Intelligent Modelling and Enforcement (BusTIME) was proposed for bus operations in and around Kochi city.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "0f8a02ba17",
+   "cat": "kerala",
+   "q": "Under which campaign, launched in 2019 by the Wayanad District Legal Services Authority (DLSA), was the first lawyer from the Kattunayakan tribe trained?",
+   "o": [
+    "Niyama Gothram",
+    "Gothra Neethi",
+    "Avakasha",
+    "Punarjani"
+   ],
+   "a": 0,
+   "e": "Niyama Gothram was initiated in 2019 by DLSA Wayanad to train children from tribal communities for law examinations.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "c27d76fec3",
+   "cat": "kerala",
+   "q": "In December 2026, the National Security Guard (NSG) and Kerala Police carried out a joint counter-hijack drill at which airport?",
+   "o": [
+    "Cochin International Airport",
+    "Calicut International Airport",
+    "Thiruvananthapuram International Airport",
+    "Kannur International Airport"
+   ],
+   "a": 2,
+   "e": "The NSG's specialised Counter-Hijack Task Force and Kerala Police conducted the joint exercise at Thiruvananthapuram airport.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "87319e2195",
+   "cat": "kerala",
+   "q": "Which film directed by Leo Thaddeus was screened in the International Competition category at the International Film Festival of Kerala (IFFK) in December 2026?",
+   "o": [
+    "Ekadesham",
+    "Chevittorma",
+    "Josephine",
+    "Priyadarshini"
+   ],
+   "a": 1,
+   "e": "Leo Thaddeus directed 'Chevittorma', which was featured in the International Competition category at IFFK 2026.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "4e78c22120",
+   "cat": "india",
+   "q": "In December 2026, K.K. Radhika enrolled with the Bar Council of Kerala, becoming the first advocate from which tribal community?",
+   "o": [
+    "Kurumba",
+    "Kattunayakan",
+    "Cholanaikkan",
+    "Irula"
+   ],
+   "a": 1,
+   "e": "K.K. Radhika became the first lawyer from the Kattunayakan tribe to enrol with the Bar Council of Kerala after being trained under the Niyama Gothram initiative.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "40cf26ea7e",
+   "cat": "india",
+   "q": "In December 2026, which vocalist was conferred the 'Nadhabrahmam' title by the Narada Gana Sabha?",
+   "o": [
+    "Sudha Ragunathan",
+    "Bombay Jayashri",
+    "Aruna Sairam",
+    "Nithyasree Mahadevan"
+   ],
+   "a": 0,
+   "e": "Vocalist Sudha Ragunathan was conferred the 'Nadhabrahmam' title by the Narada Gana Sabha in December 2026.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "9f6dce0cfb",
+   "cat": "india",
+   "q": "In December 2026, the 21st G20 Summit attended by Prime Minister Narendra Modi was hosted in which city?",
+   "o": [
+    "Miami",
+    "Rio de Janeiro",
+    "Johannesburg",
+    "Hamburg"
+   ],
+   "a": 0,
+   "e": "Prime Minister Narendra Modi attended the 21st G20 Leaders' Summit held in Miami in December 2026.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "60eb709021",
+   "cat": "india",
+   "q": "In December 2026, an AI-based dynamic bus scheduling system named 'BusTIME' was proposed to rationalise bus operations in which city?",
+   "o": [
+    "Bengaluru",
+    "Thiruvananthapuram",
+    "Kochi",
+    "Chennai"
+   ],
+   "a": 2,
+   "e": "Bus Transit Intelligent Modelling and Enforcement (BusTIME) was proposed in December 2026 to revamp four-decade-old bus schedules in and around Kochi city.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "6178a01be1",
+   "cat": "world",
+   "q": "In December 2026, Paul Martin passed away at the age of 88. He was the former Prime Minister of which country?",
+   "o": [
+    "Canada",
+    "Australia",
+    "United Kingdom",
+    "New Zealand"
+   ],
+   "a": 0,
+   "e": "Paul Martin, whose death at age 88 was confirmed in December 2026, was a former Prime Minister of Canada.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "d8c6aee43c",
+   "cat": "world",
+   "q": "Which city hosted the 21st G20 Leaders' Summit in December 2026?",
+   "o": [
+    "New York",
+    "Miami",
+    "Washington, D.C.",
+    "Los Angeles"
+   ],
+   "a": 1,
+   "e": "The 21st G20 Leaders' Summit was hosted by the United States in Miami, Florida in December 2026.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "d6dfce6f22",
+   "cat": "world",
+   "q": "In December 2026, it was announced that President Dissanayake of which country would be the Chief Guest at India's Republic Day celebrations in January 2027?",
+   "o": [
+    "Maldives",
+    "Bangladesh",
+    "Sri Lanka",
+    "Bhutan"
+   ],
+   "a": 2,
+   "e": "Sri Lankan President Dissanayake was invited as the Chief Guest for India's 2027 Republic Day celebrations, the first South Asian leader invited by the Narendra Modi government for the event.",
+   "d": "2026-12-14"
+  },
+  {
+   "id": "b963d032d2",
+   "cat": "world",
+   "q": "During the G20 Leaders' Summit in Miami in December 2026, Prime Minister Narendra Modi met with Friedrich Merz, who holds which post?",
+   "o": [
+    "President of France",
+    "Chancellor of Germany",
+    "Prime Minister of Italy",
+    "Chancellor of Austria"
+   ],
+   "a": 1,
+   "e": "Prime Minister Modi met German Chancellor Friedrich Merz on the sidelines of the G20 Leaders' Summit in Miami.",
+   "d": "2026-12-14"
   }
  ]
 }
