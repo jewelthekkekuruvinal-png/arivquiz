@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1568,6 +1568,174 @@
    "a": 1,
    "e": "Prime Minister Modi met German Chancellor Friedrich Merz on the sidelines of the G20 Leaders' Summit in Miami.",
    "d": "2026-12-14"
+  },
+  {
+   "id": "16e77debc0",
+   "cat": "kerala",
+   "q": "In December 2026, who was presented the Sergei Yesenin Prize for translating Mikhail Bulgakov’s works into Malayalam?",
+   "o": [
+    "P.J. Mathew",
+    "K. Sachidanandan",
+    "Perumbadavam Sreedharan",
+    "M. Mukundan"
+   ],
+   "a": 0,
+   "e": "P.J. Mathew was awarded the Sergei Yesenin Prize for translating Russian writer Mikhail Bulgakov's works into Malayalam.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "31918f368a",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala State Planning Board decided to set up a 'Programme Implementation Unit' (PIU) to associate with which initiative of NITI Aayog?",
+   "o": [
+    "Aspirational Districts Programme",
+    "State Support Mission",
+    "SAMARTH Scheme",
+    "Atal Innovation Mission"
+   ],
+   "a": 1,
+   "e": "The Programme Implementation Unit (PIU) is to be set up within the Planning Board to associate with NITI Aayog’s State Support Mission scheme.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "e12009d314",
+   "cat": "kerala",
+   "q": "In December 2026, which business forum was launched bringing together 32 dioceses under the Kerala Catholic Bishops’ Council (KCBC) to help curb youth migration?",
+   "o": [
+    "Network of Indian Catholic Entrepreneurs",
+    "Kerala Christian Chamber of Commerce",
+    "Syro-Latin Youth Venture Forum",
+    "Catholic Trade and Enterprise Network"
+   ],
+   "a": 0,
+   "e": "The Network of Indian Catholic Entrepreneurs was launched as a joint effort of the Syro-Malabar, Latin, and Syro-Malankara Catholic communities under KCBC.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "ccbe1bfadf",
+   "cat": "india",
+   "q": "In December 2026, India announced its intention to purchase how much worth of goods from the United States over the next five years following negotiations for an interim trade deal?",
+   "o": [
+    "$250 billion",
+    "$500 billion",
+    "$750 billion",
+    "$1 trillion"
+   ],
+   "a": 1,
+   "e": "Following the conclusion of talks on an interim trade deal, a statement indicated India's intention to purchase $500 billion of U.S. goods over the next 5 years.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "55934024c1",
+   "cat": "india",
+   "q": "Under the revised recruitment rules proposed by the Centre in December 2026, what is the ceiling set for the direct intake of Assistant Commandants in the Central Reserve Police Force (CRPF)?",
+   "o": [
+    "15%",
+    "25%",
+    "33%",
+    "50%"
+   ],
+   "a": 1,
+   "e": "The Union government moved to revise CRPF recruitment rules to cap the direct recruitment intake of Assistant Commandants at 25%.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "ace65299f4",
+   "cat": "india",
+   "q": "In December 2026, travel platform ixigo moved to expand its corporate travel business by acquiring a controlling stake in the Indian unit of which travel agency?",
+   "o": [
+    "MakeMyTrip",
+    "Yatra",
+    "EaseMyTrip",
+    "Cleartrip"
+   ],
+   "a": 1,
+   "e": "Travel agency Yatra agreed to sell a controlling stake in its India unit to ixigo.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "2e48a3c30c",
+   "cat": "india",
+   "q": "In December 2026, a high-level meeting was convened under the chairmanship of Union Home Minister Amit Shah to discuss the Mahanadi water-sharing dispute between which two states?",
+   "o": [
+    "Odisha and Chhattisgarh",
+    "Odisha and Jharkhand",
+    "Chhattisgarh and Madhya Pradesh",
+    "Odisha and West Bengal"
+   ],
+   "a": 0,
+   "e": "The meeting on the Mahanadi water dispute was attended by the Chief Ministers of Odisha and Chhattisgarh.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "d5f5ab5a85",
+   "cat": "world",
+   "q": "In December 2026, which country announced that it will make artificial intelligence (AI) safety an urgent priority when it assumes the presidency of the G20 in 2027?",
+   "o": [
+    "United Kingdom",
+    "Germany",
+    "Japan",
+    "Canada"
+   ],
+   "a": 0,
+   "e": "UK Prime Minister Andy Burnham stated at the G20 summit that Britain will prioritize AI safety when assuming the G20 presidency in 2027.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "2f79065e4e",
+   "cat": "world",
+   "q": "In December 2026, which country declared a 90-day national emergency over what the World Meteorological Organization termed the strongest El Niño since modern records began in 1950?",
+   "o": [
+    "Peru",
+    "Ecuador",
+    "Chile",
+    "Bolivia"
+   ],
+   "a": 1,
+   "e": "Ecuador declared a 90-day national emergency in response to the record-breaking El Niño event.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "9180cf03e1",
+   "cat": "world",
+   "q": "In December 2026, the United Nations Water Conference was hosted in which city, where the UAE signed an agreement to support UN OCHA work in Nepal and Colombia?",
+   "o": [
+    "Geneva",
+    "Doha",
+    "Abu Dhabi",
+    "Nairobi"
+   ],
+   "a": 2,
+   "e": "The agreement between the UAE and UN OCHA was signed in Abu Dhabi on the sidelines of the United Nations Water Conference.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "d8558d0b51",
+   "cat": "world",
+   "q": "In December 2026, Chief of Naval Staff Admiral Swaminathan held discussions to bolster maritime cooperation with Admiral Saito, who represents the navy of which country?",
+   "o": [
+    "Japan",
+    "South Korea",
+    "Vietnam",
+    "Singapore"
+   ],
+   "a": 0,
+   "e": "Japan's Admiral Saito undertook an official visit to India from December 13 to 17 to explore avenues for maritime security cooperation with Admiral Swaminathan.",
+   "d": "2026-12-15"
+  },
+  {
+   "id": "058f76a605",
+   "cat": "world",
+   "q": "In December 2026, which South American country announced the severing of its diplomatic ties with Cuba and Nicaragua?",
+   "o": [
+    "Argentina",
+    "Colombia",
+    "Paraguay",
+    "Ecuador"
+   ],
+   "a": 1,
+   "e": "Colombia announced it was severing diplomatic ties with Cuba and Nicaragua, ordering their diplomatic personnel to leave within 24 hours.",
+   "d": "2026-12-15"
   }
  ]
 }
