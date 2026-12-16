@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1736,6 +1736,188 @@
    "a": 1,
    "e": "Colombia announced it was severing diplomatic ties with Cuba and Nicaragua, ordering their diplomatic personnel to leave within 24 hours.",
    "d": "2026-12-15"
+  },
+  {
+   "id": "e427ae59b2",
+   "cat": "kerala",
+   "q": "In December 2026, which division under the Southern Railway won the first prize in the National Best Innovation Award?",
+   "o": [
+    "Palakkad division",
+    "Thiruvananthapuram division",
+    "Madurai division",
+    "Salem division"
+   ],
+   "a": 1,
+   "e": "Southern Railway's Thiruvananthapuram division won the first prize in the National Best Innovation Award in December 2026.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "bee63cb31d",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala Forest Research Institute (KFRI) collaborated with which engineering college to bridge ecology and engineering for nature-based solutions?",
+   "o": [
+    "College of Engineering Trivandrum (CET)",
+    "Government Engineering College Barton Hill",
+    "Government Engineering College (GEC) Thrissur",
+    "Government Model Engineering College Thrikkakara"
+   ],
+   "a": 2,
+   "e": "KFRI and GEC Thrissur joined forces to tackle environmental and societal challenges through technological and nature-based solutions.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "e9bd01b5a5",
+   "cat": "kerala",
+   "q": "V. Harris Bhai, who passed away in December 2026 after a six-decade-long career, was a maestro of which musical instrument?",
+   "o": [
+    "Tabla",
+    "Mridangam",
+    "Ghatam",
+    "Santoor"
+   ],
+   "a": 0,
+   "e": "Tabla maestro V. Harris Bhai passed away in December 2026 at the age of 81.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "c38286776a",
+   "cat": "kerala",
+   "q": "In December 2026, which social drama directed by Salim Ahamed was screened in the 'Malayalam Cinema Today' category at the 31st IFFK?",
+   "o": [
+    "The Guest",
+    "Ottanjaavalmaram",
+    "Fjord",
+    "Leftover"
+   ],
+   "a": 3,
+   "e": "Salim Ahamed's social drama 'Leftover' was screened in the Malayalam Cinema Today category at the 31st IFFK.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "073379d111",
+   "cat": "kerala",
+   "q": "In December 2026, which town in Kerala was announced to be developed into a 'knowledge hub'?",
+   "o": [
+    "Perinthalmanna",
+    "Kattappana",
+    "Kayamkulam",
+    "Sulthan Bathery"
+   ],
+   "a": 0,
+   "e": "The Minister announced a plan in December 2026 to develop Perinthalmanna as a knowledge hub.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "51fa0d114b",
+   "cat": "india",
+   "q": "In December 2026, the Delhi High Court ordered that a six-month ban imposed on which Indian wrestler would remain suspended until January 20?",
+   "o": [
+    "Sakshi Malik",
+    "Vinesh Phogat",
+    "Antim Panghal",
+    "Anshu Malik"
+   ],
+   "a": 1,
+   "e": "The Delhi High Court observed that the decision regarding the six-month ban on Vinesh Phogat would remain in abeyance till January 20.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "151006e407",
+   "cat": "india",
+   "q": "Who was the Ambassador of the European Union to India who highlighted in December 2026 that the upcoming India-EU Free Trade Agreement represents over 20% of world GDP?",
+   "o": [
+    "Jean Eric Pacquet",
+    "Ugo Astuto",
+    "Denis Alipov",
+    "Eric Garcetti"
+   ],
+   "a": 0,
+   "e": "Jean Eric Pacquet, the Ambassador of the European Union to India, stated that the FTA represents more than 20% of the world's GDP and two billion people.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "e836c989f6",
+   "cat": "india",
+   "q": "In December 2026, the Jammu and Kashmir Government directed Deputy Commissioners to prepare comprehensive district vision documents and five-year action plans for which period?",
+   "o": [
+    "2026-27 to 2030-31",
+    "2027-28 to 2031-32",
+    "2028-29 to 2032-33",
+    "2025-26 to 2029-30"
+   ],
+   "a": 1,
+   "e": "The J&K administration directed Deputy Commissioners to prepare comprehensive district vision documents and five-year action plans for the period 2027-28 to 2031-32.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "7021505bcc",
+   "cat": "india",
+   "q": "In December 2026, Prime Minister Narendra Modi traveled to Brussels to sign a landmark trade deal with which organization?",
+   "o": [
+    "European Union",
+    "Gulf Cooperation Council",
+    "Eurasian Economic Union",
+    "African Union"
+   ],
+   "a": 0,
+   "e": "During his tour in December 2026, PM Narendra Modi traveled to Brussels to sign a landmark trade deal with the European Union.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "28a96c64f4",
+   "cat": "world",
+   "q": "In December 2026, reports on the diplomatic reset and proposed trade agreements between India and Canada identified who as the Prime Minister of Canada?",
+   "o": [
+    "Pierre Poilievre",
+    "Mark Carney",
+    "Justin Trudeau",
+    "Chrystia Freeland"
+   ],
+   "a": 1,
+   "e": "Reports highlighted a major diplomatic reset between India and Canada under Prime Ministers Narendra Modi and Mark Carney.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "8b75e86899",
+   "cat": "world",
+   "q": "In December 2026, the United States signed a trade deal involving the purchase of Boeing aircraft and an end to nearly all tariffs on American goods with which country?",
+   "o": [
+    "Vietnam",
+    "Indonesia",
+    "Thailand",
+    "Malaysia"
+   ],
+   "a": 0,
+   "e": "The United States and Vietnam signed a trade deal that includes Boeing planes and an end to nearly all tariffs on U.S. goods.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "f9bcb004a1",
+   "cat": "world",
+   "q": "In December 2026, the U.S. administration announced that which country would quickly receive F-35 warplanes, after previously being removed from the program in 2019?",
+   "o": [
+    "Egypt",
+    "Saudi Arabia",
+    "Turkey",
+    "United Arab Emirates"
+   ],
+   "a": 2,
+   "e": "The U.S. stated Turkey would quickly receive F-35 warplanes, years after being expelled from the program in 2019 over its purchase of Russian S-400 systems.",
+   "d": "2026-12-16"
+  },
+  {
+   "id": "074fab5494",
+   "cat": "world",
+   "q": "In December 2026, envoys traveled to which country to facilitate a large-scale swap of 1,002 prisoners from each side between Russia and Ukraine?",
+   "o": [
+    "Belarus",
+    "Switzerland",
+    "Austria",
+    "Turkey"
+   ],
+   "a": 0,
+   "e": "Envoys traveled to Belarus on December 16, 2026, to conduct a prisoner swap of 1,002 prisoners from each side between Russia and Ukraine.",
+   "d": "2026-12-16"
   }
  ]
 }
