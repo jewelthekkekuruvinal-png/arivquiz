@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -1918,6 +1918,160 @@
    "a": 0,
    "e": "Envoys traveled to Belarus on December 16, 2026, to conduct a prisoner swap of 1,002 prisoners from each side between Russia and Ukraine.",
    "d": "2026-12-16"
+  },
+  {
+   "id": "19f5e9fbae",
+   "cat": "kerala",
+   "q": "In December 2026, who among the following served as the Minister for Forests in Kerala?",
+   "o": [
+    "Shibu Baby John",
+    "A.K. Saseendran",
+    "K. Raju",
+    "Thiruvanchoor Radhakrishnan"
+   ],
+   "a": 0,
+   "e": "In December 2026, Shibu Baby John served as the Forest Minister of Kerala.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "ba32490d49",
+   "cat": "kerala",
+   "q": "In December 2026, which city police department organised the 'CLICK' conclave focused on building a cyber-resilient Kerala and tackling online fraud?",
+   "o": [
+    "Kochi City Police",
+    "Kozhikode City Police",
+    "Thiruvananthapuram City Police",
+    "Kollam City Police"
+   ],
+   "a": 1,
+   "e": "The 'CLICK' conclave was organised by the Kozhikode City police to highlight cybersecurity and digital literacy.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "c0450c8ac8",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala High Court directed the State government to establish a permanent cath lab and advanced cardiac care centre at which pilgrimage centre?",
+   "o": [
+    "Guruvayur",
+    "Sabarimala",
+    "Malayattoor",
+    "Attukal"
+   ],
+   "a": 1,
+   "e": "The Kerala High Court directed the State government to set up a permanent cath lab and cardiac care facility at Sabarimala.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "edb6651edf",
+   "cat": "india",
+   "q": "In December 2026, which municipal corporation reported success in piloting 'Anvekshan', an indigenous Artificial Intelligence-based system for human recognition and QR code attendance of sanitation staff?",
+   "o": [
+    "Brihanmumbai Municipal Corporation (BMC)",
+    "Greater Chennai Corporation (GCC)",
+    "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+    "Municipal Corporation of Delhi (MCD)"
+   ],
+   "a": 0,
+   "e": "Brihanmumbai Municipal Corporation (BMC) achieved success in its pilot experiment of 'Anvekshan', an indigenous AI-based human recognition and QR code attendance system.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "0b919c09e2",
+   "cat": "india",
+   "q": "In December 2026, which statutory body launched an online portal to streamline the recognition of foreign medical qualifications and the enlistment of foreign medical institutions?",
+   "o": [
+    "Dental Council of India",
+    "National Medical Commission",
+    "Pharmacy Council of India",
+    "Indian Council of Medical Research"
+   ],
+   "a": 1,
+   "e": "The National Medical Commission (NMC) launched an online portal to provide an accessible reference for students to verify foreign medical institutions and streamline qualifications.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "9abec15368",
+   "cat": "india",
+   "q": "European Commission President Ursula von der Leyen described which trade pact signed in December 2026 as the \"mother of all deals\"?",
+   "o": [
+    "India-UK Free Trade Agreement",
+    "India-EFTA Trade and Economic Partnership Agreement",
+    "India-EU Free Trade Agreement",
+    "India-Australia Comprehensive Economic Cooperation Agreement"
+   ],
+   "a": 2,
+   "e": "European Commission President Ursula von der Leyen described the India-EU Free Trade Agreement (FTA) as the 'mother of all deals'.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "347acc8356",
+   "cat": "india",
+   "q": "Ahead of launching India’s largest drug use survey scheduled to begin by January 2027, the Union government in December 2026 announced plans to scale up addiction treatment facilities by how much over the next three years?",
+   "o": [
+    "By more than two-fold",
+    "By more than three-fold",
+    "By more than four-fold",
+    "By more than five-fold"
+   ],
+   "a": 3,
+   "e": "The Union government announced plans to scale up addiction treatment facilities by more than five-fold over the next three years.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "64f149e981",
+   "cat": "world",
+   "q": "In December 2026, alongside the signing of a landmark Free Trade Agreement with the European Union, India officially joined which €93.5 billion research and innovation flagship programme?",
+   "o": [
+    "Horizon Europe",
+    "Copernicus",
+    "InvestEU",
+    "Erasmus+"
+   ],
+   "a": 0,
+   "e": "India joined the EU's €93.5 billion Horizon Europe programme following the signing of the historic India-EU Free Trade Agreement.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "3f7e06b725",
+   "cat": "world",
+   "q": "At the 2026 G20 Leaders' Summit hosted by the United States in December 2026, member leaders adopted which joint declaration?",
+   "o": [
+    "Orlando Declaration",
+    "Doral Declaration",
+    "Miami Declaration",
+    "Tampa Declaration"
+   ],
+   "a": 1,
+   "e": "G20 leaders adopted the Doral Declaration, which emphasized deregulation, freer trade, practical cooperation, and counter-terrorism.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "ac6ff68285",
+   "cat": "world",
+   "q": "Under the India-EU Free Trade Agreement signed in December 2026, what percentage of the value of Indian exports to the EU will see immediate duty-free access?",
+   "o": [
+    "90.7%",
+    "75.5%",
+    "50.0%",
+    "30.0%"
+   ],
+   "a": 0,
+   "e": "The India-EU FTA provides for the immediate removal of duties on 90.7% of the value of what India exports to the EU.",
+   "d": "2026-12-17"
+  },
+  {
+   "id": "bbc3312cae",
+   "cat": "world",
+   "q": "In December 2026, Dan Rogers was highlighted in international news as the director of which country's intelligence agency?",
+   "o": [
+    "Australian Secret Intelligence Service (ASIS)",
+    "Secret Intelligence Service (MI6)",
+    "New Zealand Security Intelligence Service (NZSIS)",
+    "Canadian Security Intelligence Service (CSIS)"
+   ],
+   "a": 3,
+   "e": "Dan Rogers is the director of the Canadian Security Intelligence Service (CSIS).",
+   "d": "2026-12-17"
   }
  ]
 }
