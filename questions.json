@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2072,6 +2072,118 @@
    "a": 3,
    "e": "Dan Rogers is the director of the Canadian Security Intelligence Service (CSIS).",
    "d": "2026-12-17"
+  },
+  {
+   "id": "0f28e8709d",
+   "cat": "kerala",
+   "q": "In December 2026, how much grant was sanctioned to Kerala under Phase-II of the PM E-DRIVE scheme for establishing 236 electric vehicle (EV) chargers?",
+   "o": [
+    "₹43.62 crore",
+    "₹52.18 crore",
+    "₹35.40 crore",
+    "₹61.25 crore"
+   ],
+   "a": 0,
+   "e": "Under PM E-DRIVE Phase-II, Kerala received ₹43.62 crore as a grant to set up 236 EV chargers.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "7ecf748fde",
+   "cat": "kerala",
+   "q": "In December 2026, it was reported that a ₹45-crore Tribal Freedom Fighters Museum is being established by the Ministry of Tribal Affairs in which district of Kerala?",
+   "o": [
+    "Wayanad",
+    "Idukki",
+    "Palakkad",
+    "Kasaragod"
+   ],
+   "a": 0,
+   "e": "The ₹45-crore Tribal Freedom Fighters Museum is being set up in Wayanad district in association with the Kerala government.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "a32f6837d1",
+   "cat": "kerala",
+   "q": "In December 2026, the Union Law Ministry revised the norm for Fast Track Courts (FTCs) handling rape and POCSO cases from one court per 100 pending cases to one court per how many pending cases?",
+   "o": [
+    "600 pending cases",
+    "300 pending cases",
+    "400 pending cases",
+    "500 pending cases"
+   ],
+   "a": 0,
+   "e": "The Union Law Ministry revised the ratio to one court per 600 pending cases, abolishing 32 FTCs in Kerala.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "eaf861d778",
+   "cat": "kerala",
+   "q": "Which district of Kerala hosted the 11-day music and dance festival 'Swaralaya Samanwayam 2026' in December 2026?",
+   "o": [
+    "Palakkad",
+    "Thrissur",
+    "Kannur",
+    "Thiruvananthapuram"
+   ],
+   "a": 0,
+   "e": "Swaralaya Samanwayam 2026 was scheduled to be held in Palakkad from December 21 to 31.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "224415bdc9",
+   "cat": "india",
+   "q": "In December 2026, the Union Law Ministry revised the operational benchmark for Fast Track Courts dealing with rape and POCSO cases, setting the requirement to one court for every:",
+   "o": [
+    "300 pending cases",
+    "400 pending cases",
+    "500 pending cases",
+    "600 pending cases"
+   ],
+   "a": 3,
+   "e": "The Union Law Ministry revised the norm from one Fast Track Court per 100 pending cases to one court per 600 pending cases.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "0849868576",
+   "cat": "india",
+   "q": "In December 2026, the Delhi High Court directed the removal of encroachments to convert the active floodplain into a Green Zone in which designated zone along the Yamuna river?",
+   "o": [
+    "Zone ‘O’",
+    "Zone ‘A’",
+    "Zone ‘Y’",
+    "Zone ‘E’"
+   ],
+   "a": 0,
+   "e": "The Delhi High Court ordered the clearance of encroachments from Zone ‘O’ along the Yamuna river to develop the active floodplain as a Green Zone.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "3dd4467a40",
+   "cat": "india",
+   "q": "In December 2026, the World Hindu Congress was scheduled to be held in which Indian city?",
+   "o": [
+    "Varanasi",
+    "Ayodhya",
+    "Mumbai",
+    "New Delhi"
+   ],
+   "a": 2,
+   "e": "Union Home Minister Amit Shah was scheduled to address the World Hindu Congress 2026 held at the Bandra Kurla Complex (BKC) in Mumbai.",
+   "d": "2026-12-18"
+  },
+  {
+   "id": "47dc3674b9",
+   "cat": "india",
+   "q": "In December 2026, the international scientific conference 'BioMicroFrontiers 2026' was hosted at SPMVV in which city?",
+   "o": [
+    "Visakhapatnam",
+    "Tirupati",
+    "Kurnool",
+    "Vijayawada"
+   ],
+   "a": 1,
+   "e": "‘BioMicroFrontiers 2026’ commenced at Sri Padmavati Mahila Visvavidyalayam (SPMVV) in Tirupati.",
+   "d": "2026-12-18"
   }
  ]
 }
