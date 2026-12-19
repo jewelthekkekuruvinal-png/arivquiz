@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2184,6 +2184,202 @@
    "a": 1,
    "e": "‘BioMicroFrontiers 2026’ commenced at Sri Padmavati Mahila Visvavidyalayam (SPMVV) in Tirupati.",
    "d": "2026-12-18"
+  },
+  {
+   "id": "1b53bd5ad0",
+   "cat": "kerala",
+   "q": "Which film was adjudged the Best Film (Suvarna Chakoram) at the 31st International Film Festival of Kerala (IFFK) in December 2026?",
+   "o": [
+    "Gugu’s World",
+    "Selvi",
+    "Chevittorma",
+    "Kantara"
+   ],
+   "a": 0,
+   "e": "The Brazilian film 'Gugu’s World' won the best film award at the 31st edition of the International Film Festival of Kerala (IFFK).",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "737b47fa2c",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala government announced the setting up of a tribal care home for pregnant women, newborns, and young children in which area?",
+   "o": [
+    "Attappady",
+    "Edamalakkudy",
+    "Valluvadi",
+    "Panayambam"
+   ],
+   "a": 1,
+   "e": "The Kerala government decided to build a tribal care home in Edamalakkudy to provide observation and medical care for pregnant women, newborns, and children under age five.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "f6dbfc4e41",
+   "cat": "kerala",
+   "q": "According to a Central Marine Fisheries Research Institute (CMFRI) study reported in December 2026, juvenile fishing causes an annual economic loss of how much to Kerala?",
+   "o": [
+    "₹150 crore",
+    "₹240 crore",
+    "₹360 crore",
+    "₹500 crore"
+   ],
+   "a": 2,
+   "e": "A study by CMFRI revealed that juvenile fishing causes an estimated economic loss of ₹360 crore annually to Kerala.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "d112e59500",
+   "cat": "kerala",
+   "q": "Who was elected as the honorary Chief Executive Officer (CEO) of the Kerala Olympic Association in December 2026?",
+   "o": [
+    "S.N. Raghuchandran Nair",
+    "Abey George",
+    "V. Abdurahiman",
+    "M.V. Jayarajan"
+   ],
+   "a": 0,
+   "e": "S.N. Raghuchandran Nair was elected as the honorary CEO of the Kerala Olympic Association in December 2026.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "77b10edb20",
+   "cat": "kerala",
+   "q": "In December 2026, which premier research institute developed a reconstituted collagen sheet for quick and effective wound healing?",
+   "o": [
+    "Rajiv Gandhi Centre for Biotechnology (RGCB)",
+    "National Institute of Interdisciplinary Science and Technology (NIIST)",
+    "Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)",
+    "Central Institute of Fisheries Technology (CIFT)"
+   ],
+   "a": 2,
+   "e": "SCTIMST developed a reconstituted collagen sheet aimed at ensuring rapid and effective tissue healing.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "48c665eeab",
+   "cat": "india",
+   "q": "In December 2026, which State Legislative Assembly passed the Clinical Establishments Bill, bringing systems of medicine such as Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani under its regulatory scope?",
+   "o": [
+    "Maharashtra",
+    "Karnataka",
+    "Rajasthan",
+    "Madhya Pradesh"
+   ],
+   "a": 0,
+   "e": "In December 2026, the Clinical Establishments Bill was passed in the Maharashtra Assembly, covering Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "babd96046a",
+   "cat": "india",
+   "q": "In December 2026, Iron Age human skeletons were discovered at which location?",
+   "o": [
+    "Keezhadi",
+    "Malayadipatti",
+    "Mayiladumparai",
+    "Adichanallur"
+   ],
+   "a": 1,
+   "e": "Iron Age human skeletons were discovered in Malayadipatti in December 2026.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "e304ca3366",
+   "cat": "india",
+   "q": "In December 2026, the Tamil Nadu government rolled back offline tender options and mandated that all public procurements exceeding what threshold must be conducted online via the TN Tenders portal?",
+   "o": [
+    "₹5 lakh",
+    "₹10 lakh",
+    "₹25 lakh",
+    "₹50 lakh"
+   ],
+   "a": 1,
+   "e": "The Tamil Nadu government mandated that all procurements exceeding ₹10 lakh (inclusive of taxes and statutory dues) be carried out exclusively through the TN Tenders portal.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "7c7348ea0b",
+   "cat": "india",
+   "q": "In December 2026, the Indian Air Force moved to accept which fighter aircraft with concessions to prevent induction delays, with Hindustan Aeronautics Limited (HAL) having 25 airframes ready?",
+   "o": [
+    "LCA Tejas Mk1A",
+    "Tejas Mk2",
+    "Mirage 2000",
+    "MiG-29 UPG"
+   ],
+   "a": 0,
+   "e": "The Indian Air Force set out to accept LCA Tejas Mk1A jets with concessions to avoid induction delays, with HAL having 25 airframes ready.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "d41d281106",
+   "cat": "india",
+   "q": "In December 2026, the spotting of an injured, endangered Kashmir markhor (wild goat) close to the Line of Control was reported from Uri in which district?",
+   "o": [
+    "Baramulla",
+    "Kupwara",
+    "Bandipora",
+    "Poonch"
+   ],
+   "a": 0,
+   "e": "An endangered Kashmir markhor was spotted near the Line of Control in Uri, located in Baramulla district.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "b79b03194a",
+   "cat": "world",
+   "q": "In December 2026, who was reported as the Prime Minister of Japan committing to higher defence spending and strengthening ties with India and the Quad?",
+   "o": [
+    "Fumio Kishida",
+    "Sanae Takaichi",
+    "Shigeru Ishiba",
+    "Yoshihide Suga"
+   ],
+   "a": 1,
+   "e": "In December 2026, Japan's Prime Minister Sanae Takaichi committed to a defence overhaul and promoting the Japan-India Strategic and Global Partnership.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "913cc2ce97",
+   "cat": "world",
+   "q": "In December 2026, the Indian Navy partnered in a joint maritime operation resulting in the largest drug seizure ever made at sea by the coast guard of which country?",
+   "o": [
+    "Seychelles",
+    "Maldives",
+    "Mauritius",
+    "Madagascar"
+   ],
+   "a": 2,
+   "e": "The Indian Navy and Mauritius Coast Guard seized drugs worth ₹540 crore, marked by Mauritius authorities as their largest-ever drug seizure at sea.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "1342980b3f",
+   "cat": "world",
+   "q": "In December 2026, the United Nations scheduled a drawdown beginning on December 31 for its nearly 50-year-old peacekeeping force (UNIFIL) deployed in which country?",
+   "o": [
+    "Lebanon",
+    "Syria",
+    "Cyprus",
+    "Yemen"
+   ],
+   "a": 0,
+   "e": "The UN Interim Force in Lebanon (UNIFIL) was scheduled to begin a drawdown starting December 31, 2026.",
+   "d": "2026-12-19"
+  },
+  {
+   "id": "1cde411de3",
+   "cat": "world",
+   "q": "Under which operation did the United States impose Iran-related sanctions on two Indian companies in December 2026 for facilitating petroleum trade?",
+   "o": [
+    "Operation Maximum Pressure",
+    "Operation Economic Outcast",
+    "Operation Desert Choke",
+    "Operation Swift Sanction"
+   ],
+   "a": 1,
+   "e": "The U.S. targeted Tuticorin-based Aacen Shipping Agencies and Mumbai-based U.M. Khona and Co. under Operation Economic Outcast.",
+   "d": "2026-12-19"
   }
  ]
 }
