@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2380,6 +2380,104 @@
    "a": 1,
    "e": "The U.S. targeted Tuticorin-based Aacen Shipping Agencies and Mumbai-based U.M. Khona and Co. under Operation Economic Outcast.",
    "d": "2026-12-19"
+  },
+  {
+   "id": "1709f8ee56",
+   "cat": "kerala",
+   "q": "In December 2026, a winter bird survey recorded 180 species in which protected area of Kerala?",
+   "o": [
+    "Shendurney Wildlife Sanctuary",
+    "Peppara Wildlife Sanctuary",
+    "Chinnar Wildlife Sanctuary",
+    "Neyyar Wildlife Sanctuary"
+   ],
+   "a": 1,
+   "e": "A winter bird survey conducted in December 2026 recorded 180 bird species in Peppara Wildlife Sanctuary.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "d8b15f7343",
+   "cat": "kerala",
+   "q": "In December 2026, the first phase alignment of the 16.2-km Punalur bypass, featuring a dedicated footpath for pilgrims, was cleared linking which two places?",
+   "o": [
+    "Edamon and Vilakkudy",
+    "Thenmala and Punalur",
+    "Punalur and Pathanapuram",
+    "Anchal and Edamon"
+   ],
+   "a": 0,
+   "e": "The Phase I alignment of the 16.2-km Punalur bypass project was cleared linking Edamon to Vilakkudy.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "ac2bae555f",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala government confirmed steps to take over land earmarked for setting up an All India Institute of Medical Sciences (AIIMS) in which location?",
+   "o": [
+    "Kinalur",
+    "Kanjikode",
+    "Cherthala",
+    "Cheemeni"
+   ],
+   "a": 0,
+   "e": "The Kerala government reiterated that it will take over land marked for the proposed AIIMS in Kinalur.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "d6b37d3bff",
+   "cat": "kerala",
+   "q": "In December 2026, the Idukki District Collector directed the Travancore Devaswom Board (TDB) to cap the daily pilgrim footfall on the Sathram-Sannidhanam route via Pullumedu at:",
+   "o": [
+    "1,500",
+    "5,000",
+    "3,000",
+    "10,000"
+   ],
+   "a": 2,
+   "e": "The Idukki Collector directed the TDB to cap the daily footfall at 3,000 pilgrims on the Sathram-Sannidhanam route via Pullumedu.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "8202542764",
+   "cat": "india",
+   "q": "According to the draft voter list published in West Bengal in December 2026, which district had the highest number of electors?",
+   "o": [
+    "South 24 Parganas",
+    "Hooghly",
+    "Nadia",
+    "Purba Bardhaman"
+   ],
+   "a": 0,
+   "e": "West Bengal's draft voter list released in December 2026 showed that South 24 Parganas had the most electors in the state.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "67a8e9a807",
+   "cat": "india",
+   "q": "According to the draft voter list published in December 2026, what was the total electorate size of West Bengal?",
+   "o": [
+    "6.85 crore",
+    "5.95 crore",
+    "7.40 crore",
+    "8.15 crore"
+   ],
+   "a": 0,
+   "e": "West Bengal's draft voter list published in December 2026 placed the state's total electorate at 6.85 crore.",
+   "d": "2026-12-20"
+  },
+  {
+   "id": "09858150bd",
+   "cat": "india",
+   "q": "In December 2026, the founder of which organisation was awarded a medal by the Indian Society of Nephrology?",
+   "o": [
+    "TANKER",
+    "CRY",
+    "Goonj",
+    "Smile Foundation"
+   ],
+   "a": 0,
+   "e": "The founder of TANKER was conferred a medal by the Indian Society of Nephrology in December 2026.",
+   "d": "2026-12-20"
   }
  ]
 }
