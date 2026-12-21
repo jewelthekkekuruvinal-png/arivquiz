@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2478,6 +2478,76 @@
    "a": 0,
    "e": "The founder of TANKER was conferred a medal by the Indian Society of Nephrology in December 2026.",
    "d": "2026-12-20"
+  },
+  {
+   "id": "1fd7422d4e",
+   "cat": "kerala",
+   "q": "In December 2026, who was declared the winner of the Rajalakshmi Literary Award?",
+   "o": [
+    "N.P. Vijayakrishnan",
+    "K.P. Ramanunni",
+    "M. Mukundan",
+    "C. Radhakrishnan"
+   ],
+   "a": 0,
+   "e": "N.P. Vijayakrishnan was selected for the Rajalakshmi Literary Award in December 2026.",
+   "d": "2026-12-21"
+  },
+  {
+   "id": "89c8323081",
+   "cat": "kerala",
+   "q": "In December 2026, which digital house numbering system was announced in Kerala to assign 10-digit numbers to houses?",
+   "o": [
+    "e-Bhavan",
+    "Digi Doors",
+    "Smart Vilasam",
+    "Digi Griha"
+   ],
+   "a": 1,
+   "e": "Under the new initiative, a digital house numbering system named Digi Doors assigns 10-digit numbers to houses.",
+   "d": "2026-12-21"
+  },
+  {
+   "id": "02d7fe0b63",
+   "cat": "kerala",
+   "q": "In December 2026, which premier institute in Kerala planned, in a first, training sessions on the space economy for Indian Economic Service (IES) officer trainees?",
+   "o": [
+    "Indian Institute of Science Education and Research (IISER) Thiruvananthapuram",
+    "National Institute of Technology (NIT) Calicut",
+    "Indian Institute of Space Science and Technology (IIST)",
+    "Indian Institute of Management (IIM) Kozhikode"
+   ],
+   "a": 2,
+   "e": "IIST planned, in a first, sessions on the space economy tailored for Indian Economic Service officer trainees.",
+   "d": "2026-12-21"
+  },
+  {
+   "id": "b7118f83f7",
+   "cat": "kerala",
+   "q": "In December 2026, which preventive healthcare project was launched in Kerala to provide door-to-door healthcare along with Unique Health Identifier (UHID) cards?",
+   "o": [
+    "Arogyakiranam",
+    "Jeevadhara",
+    "Hridayaragam",
+    "Karunya Suraksha"
+   ],
+   "a": 2,
+   "e": "Hridayaragam was introduced to bring preventive healthcare to citizens' doorsteps along with unique health identifier (UHID) cards.",
+   "d": "2026-12-21"
+  },
+  {
+   "id": "c6c7c2d953",
+   "cat": "kerala",
+   "q": "What was the theme of the Little KITEs camps organised in Kerala in December 2026 to build low-cost assistive devices?",
+   "o": [
+    "Koodeyundu Karuthalayi",
+    "Oppam Undu",
+    "Snehasparsham",
+    "Sahayathrika"
+   ],
+   "a": 0,
+   "e": "The Little KITEs camps focused on building low-cost assistive devices were held under the theme 'Koodeyundu Karuthalayi'.",
+   "d": "2026-12-21"
   }
  ]
 }
