@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2548,6 +2548,62 @@
    "a": 0,
    "e": "The Little KITEs camps focused on building low-cost assistive devices were held under the theme 'Koodeyundu Karuthalayi'.",
    "d": "2026-12-21"
+  },
+  {
+   "id": "d8144d7749",
+   "cat": "kerala",
+   "q": "In December 2026, the Kerala Administrative Service (KAS) marked the completion of five years since its first batch entered service in December 2021. Which institute organised the 18-month training for this first batch of 105 KAS officers?",
+   "o": [
+    "Institute of Management in Government",
+    "Kerala Institute of Local Administration",
+    "Gulati Institute of Finance and Taxation",
+    "Lal Bahadur Shastri National Academy of Administration"
+   ],
+   "a": 0,
+   "e": "The first batch of 105 KAS officers underwent an 18-month training programme organised by the Institute of Management in Government (IMG).",
+   "d": "2026-12-22"
+  },
+  {
+   "id": "d19038993a",
+   "cat": "kerala",
+   "q": "Under the excise policy approved by the ruling front in Kerala in December 2026, new bar licences will no longer be issued to which category of hotels?",
+   "o": [
+    "Three-star hotels",
+    "Four-star hotels",
+    "Five-star hotels",
+    "Heritage hotels"
+   ],
+   "a": 0,
+   "e": "Under the approved excise policy, only four- and five-star hotels will be issued bar licences in the future, disallowing new three-star hotels.",
+   "d": "2026-12-22"
+  },
+  {
+   "id": "de9950fff5",
+   "cat": "kerala",
+   "q": "In December 2026, which cultural festival was announced to celebrate Christmas and New Year in Kerala's capital city, Thiruvananthapuram?",
+   "o": [
+    "Varnolsavam",
+    "Vasanthotsavam",
+    "Nisagandhi Festival",
+    "Samanwayam"
+   ],
+   "a": 0,
+   "e": "Varnolsavam was announced to add colour and light to Christmas and New Year celebrations in Thiruvananthapuram.",
+   "d": "2026-12-22"
+  },
+  {
+   "id": "84acac3d5c",
+   "cat": "kerala",
+   "q": "In December 2026, the Orthodox Church announced plans to explore setting up a private university following the passage of which Bill by the Kerala Legislative Assembly?",
+   "o": [
+    "Kerala Private Universities & Knowledge Valley Bill",
+    "Kerala Higher Education Reforms Bill",
+    "Kerala Knowledge Economy Promotion Bill",
+    "Kerala Deemed Universities Regulation Bill"
+   ],
+   "a": 0,
+   "e": "The initiative was planned after the Kerala Legislative Assembly passed the Kerala Private Universities & Knowledge Valley Bill.",
+   "d": "2026-12-22"
   }
  ]
 }
