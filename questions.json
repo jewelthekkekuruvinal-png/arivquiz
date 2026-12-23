@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2604,6 +2604,160 @@
    "a": 0,
    "e": "The initiative was planned after the Kerala Legislative Assembly passed the Kerala Private Universities & Knowledge Valley Bill.",
    "d": "2026-12-22"
+  },
+  {
+   "id": "1ac13c629b",
+   "cat": "kerala",
+   "q": "In December 2026, Bharat Petroleum Corporation Limited (BPCL) flagged off the first consignment of organic manure produced at its Brahmapuram CBG plant to be marketed through which entity?",
+   "o": [
+    "Fertilisers and Chemicals Travancore (FACT)",
+    "Rashtriya Chemicals and Fertilizers (RCF)",
+    "National Fertilizers Limited (NFL)",
+    "Madras Fertilizers Limited (MFL)"
+   ],
+   "a": 0,
+   "e": "The organic manure produced at BPCL's Brahmapuram CBG Plant is being marketed through FACT's distribution network.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "f80aa87e62",
+   "cat": "kerala",
+   "q": "In December 2026, the Saras fair featuring women entrepreneurs from 25 States was held at which location in Kerala?",
+   "o": [
+    "Kooriyad",
+    "Vechoor",
+    "Thengilakkadavu",
+    "Mangalapuram"
+   ],
+   "a": 0,
+   "e": "The 10-day Saras fair bringing together women entrepreneurs from 25 States was held at Kooriyad.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "8093869b66",
+   "cat": "kerala",
+   "q": "In December 2026, in which grama panchayat was the pilot survey for 'family sustainability mapping' scheduled to be rolled out before Statewide expansion in Kerala?",
+   "o": [
+    "Kottukal",
+    "Kumily",
+    "Alathur",
+    "Chirayinkeezhu"
+   ],
+   "a": 0,
+   "e": "The community-level pilot of the family sustainability mapping survey was planned for Kottukal grama panchayat in Thiruvananthapuram district.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "1530476df3",
+   "cat": "india",
+   "q": "In December 2026, who was appointed as India's next High Commissioner to Sri Lanka?",
+   "o": [
+    "Arindam Bagchi",
+    "Gopal Baglay",
+    "Randhir Jaiswal",
+    "Vikram Misri"
+   ],
+   "a": 0,
+   "e": "Former MEA spokesperson and envoy to the UN in Geneva, Arindam Bagchi, was appointed as India's next High Commissioner to Sri Lanka in December 2026.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "53d64df0e6",
+   "cat": "india",
+   "q": "In December 2026, the Centre and the Wildlife Board granted approval to the 2,000 MW Sharavathi Pumped Storage Project located in which state?",
+   "o": [
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "a": 2,
+   "e": "The Centre and the Wildlife Board gave approval to Karnataka's 2,000 MW Sharavathi Pumped Storage Project in December 2026.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "019e1879af",
+   "cat": "india",
+   "q": "In December 2026, the Vivekananda International Foundation partnered with which organisation to unveil the Delhi Declaration on 'Religious Harmony and Peaceful Coexistence'?",
+   "o": [
+    "Organisation of Islamic Cooperation",
+    "Muslim World League",
+    "World Muslim Congress",
+    "International Islamic Fiqh Academy"
+   ],
+   "a": 1,
+   "e": "The Vivekananda International Foundation and the Muslim World League unveiled the Delhi Declaration on 'Religious Harmony and Peaceful Coexistence' in December 2026.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "dfffa61fba",
+   "cat": "india",
+   "q": "In December 2026, the Bombay High Court struck down Maharashtra's Certificate Course in Modern Pharmacology (CCMP) scheme, ruling that it provided no authority to practise allopathy to practitioners of which system?",
+   "o": [
+    "Siddha",
+    "Naturopathy",
+    "Homeopathy",
+    "Unani"
+   ],
+   "a": 2,
+   "e": "In December 2026, the Bombay High Court set aside Maharashtra's 2014 law, clarifying that CCMP conferred no authority on homeopaths to practise allopathic medicine.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "e30353b70e",
+   "cat": "world",
+   "q": "In December 2026, the UN Security Council recommended veteran UN official Catherine Pollard as the caretaker Secretary-General. Which country is she from?",
+   "o": [
+    "Guyana",
+    "Ghana",
+    "Trinidad and Tobago",
+    "Jamaica"
+   ],
+   "a": 0,
+   "e": "Catherine Pollard of Guyana was recommended by the UN Security Council as caretaker Secretary-General after permanent members failed to agree on a permanent successor to António Guterres.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "b99eaac0c4",
+   "cat": "world",
+   "q": "In December 2026, who was named as India's next High Commissioner to Sri Lanka?",
+   "o": [
+    "Randhir Jaiswal",
+    "Arindam Bagchi",
+    "Gopal Baglay",
+    "Santosh Jha"
+   ],
+   "a": 1,
+   "e": "Former MEA spokesperson and India's envoy to the UN in Geneva, Arindam Bagchi, was appointed as the next High Commissioner to Sri Lanka.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "9d7cada853",
+   "cat": "world",
+   "q": "In December 2026, the Indian Army Chief visited which country to bolster bilateral defence cooperation and laid a wreath at the Mausoleum of Mohammed V?",
+   "o": [
+    "Morocco",
+    "Egypt",
+    "Algeria",
+    "Tunisia"
+   ],
+   "a": 0,
+   "e": "The Indian Army Chief visited Morocco, received a Guard of Honour by the Royal Armed Forces, and laid a wreath at the Mausoleum of Mohammed V in Rabat.",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "d70298e5c7",
+   "cat": "world",
+   "q": "The Trans-Tasman Trophy, highlighted in sports news in December 2026, is a Test cricket series contested between Australia and which country?",
+   "o": [
+    "South Africa",
+    "England",
+    "New Zealand",
+    "West Indies"
+   ],
+   "a": 2,
+   "e": "The Trans-Tasman Trophy is the bilateral Test cricket trophy contested between Australia and New Zealand.",
+   "d": "2026-12-23"
   }
  ]
 }
