@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2758,6 +2758,188 @@
    "a": 2,
    "e": "The Trans-Tasman Trophy is the bilateral Test cricket trophy contested between Australia and New Zealand.",
    "d": "2026-12-23"
+  },
+  {
+   "id": "cf36694a7d",
+   "cat": "kerala",
+   "q": "In December 2026, a study by the Centre for Development Studies (CDS) led by Prof. Vinoj Abraham recommended the establishment of which body to monitor student mobility for higher education?",
+   "o": [
+    "Kerala Student Migration Observatory",
+    "Kerala Academic Mobility Bureau",
+    "Pravasi Higher Education Directorate",
+    "Kerala Youth Overseas Study Centre"
+   ],
+   "a": 0,
+   "e": "The CDS study 'International Migration for Higher Education from Kerala' recommended setting up the Kerala Student Migration Observatory along with district-level overseas education guidance centres.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "30e950a251",
+   "cat": "kerala",
+   "q": "In December 2026, India Post partnered with which public transport entity to utilise its extensive network for faster delivery of parcels and mail?",
+   "o": [
+    "Kerala State Road Transport Corporation (KSRTC)",
+    "Kochi Metro Rail Limited (KMRL)",
+    "State Water Transport Department (SWTD)",
+    "Kerala Rail Development Corporation (K-Rail)"
+   ],
+   "a": 0,
+   "e": "KSRTC and India Post joined hands to leverage KSRTC's bus network to facilitate faster delivery of India Post mail and parcels.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "797e9b4766",
+   "cat": "kerala",
+   "q": "In December 2026, which police office in Kerala was awarded an ISO certification following an audit of its public service mechanisms, digitised records, and grievance redressal?",
+   "o": [
+    "Kozhikode Rural police office",
+    "Ernakulam Rural police office",
+    "Thrissur City police commissionerate",
+    "Kollam Rural police office"
+   ],
+   "a": 0,
+   "e": "The Kozhikode Rural police office received ISO certification following a comprehensive audit of its administrative and public service mechanisms.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "bdc8eddb90",
+   "cat": "kerala",
+   "q": "In December 2026, the Kochi Municipal Corporation announced a design contest to give a pedestrian-friendly makeover to which major commercial street?",
+   "o": [
+    "Broadway",
+    "Princess Street",
+    "Bazaar Road",
+    "Convent Road"
+   ],
+   "a": 0,
+   "e": "The Kochi Corporation proposed a design contest to give Broadway a pedestrian-friendly makeover as a commercial destination.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "86526290b6",
+   "cat": "india",
+   "q": "In December 2026, which State government signed a pact with ElevenLabs, facilitated by T-Hub, to offer regional-language Voice AI services?",
+   "o": [
+    "Telangana",
+    "Andhra Pradesh",
+    "Karnataka",
+    "Tamil Nadu"
+   ],
+   "a": 0,
+   "e": "The Telangana government inked a partnership with ElevenLabs, facilitated by T-Hub, to provide Voice AI Telugu services.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "d8c7078f70",
+   "cat": "india",
+   "q": "In December 2026, which valley in Ladakh was allotted 1.5 acres of defence land for the construction of a civilian airport?",
+   "o": [
+    "Suru Valley",
+    "Nubra Valley",
+    "Zanskar Valley",
+    "Markha Valley"
+   ],
+   "a": 1,
+   "e": "Nubra Valley in Ladakh was granted 1.5 acres of defence land to facilitate the development of a civilian airport.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "c24929a978",
+   "cat": "india",
+   "q": "In December 2026, a diversion irrigation project was inaugurated in Satna, Madhya Pradesh, to bring water from which river to the Vindhya region?",
+   "o": [
+    "Chambal",
+    "Betwa",
+    "Narmada",
+    "Son"
+   ],
+   "a": 2,
+   "e": "The diversion irrigation project launched in Satna was designed to channel Narmada river water to the Vindhya region.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "d69e28c020",
+   "cat": "india",
+   "q": "In December 2026, discussions resurfaced in Karnataka over the implementation of a caste survey report submitted by a commission headed by whom?",
+   "o": [
+    "K.M. Natarajan",
+    "Madhusudan R. Naik",
+    "Ambasankar",
+    "B.P. Mandal"
+   ],
+   "a": 1,
+   "e": "The caste survey report that generated debate in Karnataka was prepared by the Madhusudan R. Naik-headed Commission.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "e14503ebd1",
+   "cat": "world",
+   "q": "In December 2026, which East African country was officially declared Ebola-free by its health ministry after recording its first-ever case in October?",
+   "o": [
+    "Kenya",
+    "Uganda",
+    "Tanzania",
+    "Rwanda"
+   ],
+   "a": 0,
+   "e": "Kenya was officially declared Ebola-free after managing its first-ever case recorded on October 6, 2026.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "3bb83f3151",
+   "cat": "world",
+   "q": "Which legendary Hollywood actor and filmmaker passed away at the age of 96 at his home in Carmel, California, in December 2026?",
+   "o": [
+    "Gene Hackman",
+    "Clint Eastwood",
+    "Robert Redford",
+    "Warren Beatty"
+   ],
+   "a": 1,
+   "e": "Legendary Hollywood actor and filmmaker Clint Eastwood passed away peacefully of natural causes at age 96 on December 22, 2026.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "cf26009d01",
+   "cat": "world",
+   "q": "In December 2026, Turkey and Saudi Arabia held talks on joint defence production featuring which fifth-generation fighter jet developed by TUSAS?",
+   "o": [
+    "Hürjet",
+    "Anka-3",
+    "Kaan",
+    "Kızılelma"
+   ],
+   "a": 2,
+   "e": "Turkey and Saudi Arabia sought joint production of fighter jets and drones, highlighting the fifth-generation Kaan fighter jet.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "dcff09a180",
+   "cat": "world",
+   "q": "In December 2026, the United States announced an agreement to extend its trade truce for six months until July 10, 2027, with which country?",
+   "o": [
+    "India",
+    "Mexico",
+    "Vietnam",
+    "China"
+   ],
+   "a": 3,
+   "e": "The Trump administration announced that the U.S. and China agreed to extend their bilateral trade truce by six months until July 10, 2027.",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "739d4d8e8b",
+   "cat": "world",
+   "q": "In December 2026, the ruling party leadership of which country endorsed military chief Muhoozi Kainerugaba to succeed his father, Yoweri Museveni, as president?",
+   "o": [
+    "Uganda",
+    "Zimbabwe",
+    "Equatorial Guinea",
+    "Cameroon"
+   ],
+   "a": 0,
+   "e": "Uganda's ruling party leadership endorsed 52-year-old military chief Muhoozi Kainerugaba to succeed his father, President Yoweri Museveni.",
+   "d": "2026-12-24"
   }
  ]
 }
