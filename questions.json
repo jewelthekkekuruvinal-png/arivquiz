@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -2940,6 +2940,174 @@
    "a": 0,
    "e": "Uganda's ruling party leadership endorsed 52-year-old military chief Muhoozi Kainerugaba to succeed his father, President Yoweri Museveni.",
    "d": "2026-12-24"
+  },
+  {
+   "id": "a94f91e974",
+   "cat": "kerala",
+   "q": "In December 2026, which institution secured the second rank among R&D laboratories in the NITI Aayog-FAST India Institutional Research Translation Score assessment?",
+   "o": [
+    "CSIR-National Institute for Interdisciplinary Science and Technology (NIIST)",
+    "Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)",
+    "Rajiv Gandhi Centre for Biotechnology (RGCB)",
+    "Kerala Forest Research Institute (KFRI)"
+   ],
+   "a": 0,
+   "e": "CSIR-NIIST in Kerala ranked second among R&D laboratories in the NITI Aayog-FAST India Institutional Research Translation Score assessment.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "c605fbef96",
+   "cat": "kerala",
+   "q": "In December 2026, which marine creature did the Central Marine Fisheries Research Institute (CMFRI) claim to have bred in captivity?",
+   "o": [
+    "Red starfish",
+    "Sea horse",
+    "Green turtle",
+    "Giant clam"
+   ],
+   "a": 0,
+   "e": "CMFRI claimed to have successfully bred the tropical Indo-Pacific red starfish in captivity.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "e675c8237d",
+   "cat": "kerala",
+   "q": "According to the Swachh Survekshan rankings for 2025-26 reported in December 2026, how many urban local bodies from Kerala featured in the list of top 100 cleanest cities in India?",
+   "o": [
+    "8",
+    "10",
+    "12",
+    "16"
+   ],
+   "a": 2,
+   "e": "Twelve urban local bodies from Kerala secured ranks in the list of the top 100 cleanest cities in the country, up from eight the previous year.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "e30d1f586a",
+   "cat": "kerala",
+   "q": "In December 2026, which mission was highlighted for providing lifelong, individual care and support for persons with disabilities in Kerala?",
+   "o": [
+    "CM Kaaval Mission",
+    "CM Sneha Mission",
+    "CM Karunya Mission",
+    "CM Suraksha Mission"
+   ],
+   "a": 0,
+   "e": "The CM Kaaval Mission was announced to provide lifelong, individual care and support for persons with disabilities.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "c40fc79ccd",
+   "cat": "india",
+   "q": "In December 2026, which State established India's first Directorate of Consumer Affairs to monitor misleading advertisements, dark patterns, and unfair trade practices?",
+   "o": [
+    "Karnataka",
+    "Tamil Nadu",
+    "Maharashtra",
+    "Kerala"
+   ],
+   "a": 0,
+   "e": "Karnataka became the first State in India to set up a dedicated Directorate of Consumer Affairs and adopt the 'Nambike' resolution.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "6a8d3dc995",
+   "cat": "india",
+   "q": "In December 2026, Prime Minister Narendra Modi held a phone conversation to discuss bilateral ties with Balendra Shah, the Prime Minister of which country?",
+   "o": [
+    "Bhutan",
+    "Nepal",
+    "Bangladesh",
+    "Mauritius"
+   ],
+   "a": 1,
+   "e": "Prime Minister Narendra Modi held a phone conversation with his Nepalese counterpart Balendra Shah in December 2026.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "3c7044df81",
+   "cat": "india",
+   "q": "In December 2026, a portion of a 500-year-old heritage structure dating back to the Vijayanagara era collapsed at the Virupaksha temple, which is situated in which historical site?",
+   "o": [
+    "Hampi",
+    "Badami",
+    "Pattadakal",
+    "Aihole"
+   ],
+   "a": 0,
+   "e": "A 500-year-old heritage structure used as a kitchen in the Vijayanagara era collapsed at Hampi's Virupaksha temple in Karnataka.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "c9b2712a2a",
+   "cat": "india",
+   "q": "In December 2026, the Union Cabinet approved a project to expand the highway connecting which two cities to six lanes?",
+   "o": [
+    "Bengaluru and Chennai",
+    "Hyderabad and Vijayawada",
+    "Kochi and Thiruvananthapuram",
+    "Bhubaneswar and Visakhapatnam"
+   ],
+   "a": 1,
+   "e": "The Union Cabinet approved the six-laning of the highway between Hyderabad and Vijayawada to facilitate faster and more convenient travel.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "21464b238e",
+   "cat": "world",
+   "q": "In December 2026, Prime Minister Narendra Modi held a phone conversation to reaffirm bilateral commitments with Balendra Shah, the Prime Minister of which neighboring country?",
+   "o": [
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka",
+    "Bangladesh"
+   ],
+   "a": 0,
+   "e": "In December 2026, Prime Minister Narendra Modi spoke with his Nepalese counterpart, Balendra Shah, committing to take bilateral relations to new heights.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "4e197214a7",
+   "cat": "world",
+   "q": "In December 2026, Bangladesh signed an agreement to purchase which model of fighter jets from China?",
+   "o": [
+    "J-10CE",
+    "J-20",
+    "JF-17 Thunder",
+    "Shenyang J-15"
+   ],
+   "a": 0,
+   "e": "In December 2026, Bangladesh inked a deal with China for the procurement of J-10CE fighter jets.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "34aed43035",
+   "cat": "world",
+   "q": "In December 2026, who served as the U.S. Secretary of Labour when a review into the offshoring of American jobs was initiated?",
+   "o": [
+    "Keith Sonderling",
+    "Dan Rogers",
+    "Pete Buttigieg",
+    "Robert F. Kennedy Jr."
+   ],
+   "a": 0,
+   "e": "U.S. Secretary of Labour Keith Sonderling stated that his department would review and address the offshoring of American jobs through global capability centres.",
+   "d": "2026-12-25"
+  },
+  {
+   "id": "86ebcf8d80",
+   "cat": "world",
+   "q": "In December 2026, Bangladesh Railway requested an immediate halt to Indian cargo operations along which border rail corridor in Chuadanga district?",
+   "o": [
+    "Darshana-Gede",
+    "Petrapole-Benapole",
+    "Haldibari-Chilahati",
+    "Radhikapur-Birol"
+   ],
+   "a": 0,
+   "e": "Bangladesh Railway requested an immediate suspension of cargo operations along the Darshana-Gede corridor citing border security concerns.",
+   "d": "2026-12-25"
   }
  ]
 }
