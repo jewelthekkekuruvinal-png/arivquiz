@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -3108,6 +3108,160 @@
    "a": 0,
    "e": "Bangladesh Railway requested an immediate suspension of cargo operations along the Darshana-Gede corridor citing border security concerns.",
    "d": "2026-12-25"
+  },
+  {
+   "id": "858d88644d",
+   "cat": "kerala",
+   "q": "In December 2026, who was appointed as the head of the Kerala State Film Award Jury?",
+   "o": [
+    "Girish Kasaravalli",
+    "Appu Bhattathiri",
+    "P. Sukumar",
+    "Salim Ahamed"
+   ],
+   "a": 0,
+   "e": "Renowned filmmaker Girish Kasaravalli was appointed as the chairperson of the Kerala State Film Award Jury in December 2026.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "e980b913c3",
+   "cat": "kerala",
+   "q": "In December 2026, a 214-metre-long bowstring steel arch bridge modelled on an erstwhile Travancore-era structure opened to trial traffic connecting which two districts of Kerala?",
+   "o": [
+    "Kollam and Pathanamthitta",
+    "Ernakulam and Idukki",
+    "Kottayam and Alappuzha",
+    "Thrissur and Palakkad"
+   ],
+   "a": 1,
+   "e": "The 214-metre-long bowstring steel arch bridge connecting Ernakulam and Idukki was opened to trial traffic in December 2026.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "ba2c567b0f",
+   "cat": "kerala",
+   "q": "In December 2026, which tourism festival was announced to begin on January 1 to showcase the tourism potential of Kaippurathupalam?",
+   "o": [
+    "Gramolsavam",
+    "Puzhayoram",
+    "Kai-Olam",
+    "Nattinpuram"
+   ],
+   "a": 2,
+   "e": "The 'Kai-Olam' festival was announced to begin on January 1 to create a rural tourism experience at Kaippurathupalam.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "6c3be37d6b",
+   "cat": "kerala",
+   "q": "In December 2026, which firm was scheduled to hand over 55 acres of recovered land to the Kochi Corporation after biomining legacy waste at Brahmapuram?",
+   "o": [
+    "Clean Kerala Company",
+    "Zonta Infratech",
+    "Suchitwa Green Tech",
+    "Bhumi Green Energy"
+   ],
+   "a": 3,
+   "e": "Bhumi Green Energy was scheduled to formally hand over 55 acres of recovered land at Brahmapuram to the Kochi Corporation after biomining around 8.96 lakh metric tonnes of legacy waste.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "04b4aaf37d",
+   "cat": "india",
+   "q": "In December 2026, a High Court-appointed committee headed by which retired judge highlighted that illegal coal mining in Meghalaya will continue unless accountability is fixed?",
+   "o": [
+    "Justice B.P. Katakey",
+    "Justice K.T. Sankaran",
+    "Justice Ranjana Desai",
+    "Justice Pinaki Chandra Ghose"
+   ],
+   "a": 0,
+   "e": "The Justice B.P. Katakey Commission rejected the Meghalaya government's claim that illegal coal mining activities had stopped.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "a4fdcede98",
+   "cat": "india",
+   "q": "In December 2026, the Bihar government announced its first Cabinet meeting outside Patna would be held at the Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex situated in which district?",
+   "o": [
+    "Vaishali",
+    "Nalanda",
+    "Gaya",
+    "West Champaran"
+   ],
+   "a": 0,
+   "e": "Bihar Chief Minister Samrat Choudhary scheduled his first-ever Cabinet meeting outside Patna at the Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex in Vaishali.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "95e76dbec9",
+   "cat": "india",
+   "q": "In December 2026, which agency was set to hand over 55 acres of recovered land at Brahmapuram to the Kochi Municipal Corporation following the biomining of legacy waste?",
+   "o": [
+    "Bhumi Green Energy",
+    "Eco Pro Enviro",
+    "Ramky Enviro Engineers",
+    "Antony Waste Handling"
+   ],
+   "a": 0,
+   "e": "Bhumi Green Energy cleared around 8.96 lakh metric tonnes of legacy waste at Brahmapuram to reclaim 55 acres of land.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "e8f5c75da0",
+   "cat": "world",
+   "q": "In a landmark verdict reviewed in December 2026, the International Court of Justice (ICJ) found which country responsible for genocide?",
+   "o": [
+    "Myanmar",
+    "Sudan",
+    "Syria",
+    "Rwanda"
+   ],
+   "a": 0,
+   "e": "In its 2026 decisions, the International Court of Justice found Myanmar responsible for genocide.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "988179813a",
+   "cat": "world",
+   "q": "In December 2026, the Transitional Sovereignty Council of Sudan officially declared which neighbouring country an \"aggressor state\" following escalating border fighting?",
+   "o": [
+    "Eritrea",
+    "Ethiopia",
+    "Chad",
+    "South Sudan"
+   ],
+   "a": 1,
+   "e": "In December 2026, Sudan declared Ethiopia an 'aggressor state' amid cross-border clashes.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "bf683aecbe",
+   "cat": "world",
+   "q": "In December 2026, Russian President Vladimir Putin confirmed that a Russian missile had unintentionally crossed into the airspace of which Nordic nation, where it was intercepted and shot down?",
+   "o": [
+    "Norway",
+    "Sweden",
+    "Finland",
+    "Denmark"
+   ],
+   "a": 2,
+   "e": "Finnish fighter jets shot down a Russian missile that unintentionally crossed into Finland's airspace in December 2026.",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "8cec869415",
+   "cat": "world",
+   "q": "According to findings highlighted in December 2026, the International Court of Justice (ICJ) affirmed that the right to strike is protected under the conventions of which organisation?",
+   "o": [
+    "World Trade Organization",
+    "United Nations Human Rights Council",
+    "International Maritime Organization",
+    "International Labour Organization"
+   ],
+   "a": 3,
+   "e": "The ICJ confirmed in 2026 that the right to strike is protected under International Labour Organization (ILO) conventions.",
+   "d": "2026-12-29"
   }
  ]
 }
