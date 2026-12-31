@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -3262,6 +3262,174 @@
    "a": 3,
    "e": "The ICJ confirmed in 2026 that the right to strike is protected under International Labour Organization (ILO) conventions.",
    "d": "2026-12-29"
+  },
+  {
+   "id": "94aa94623e",
+   "cat": "kerala",
+   "q": "In December 2026, which initiative was announced to curb ganja cultivation in forest areas under Kerala's anti-drug drive 'Operation Toofan'?",
+   "o": [
+    "Operation Weed Out",
+    "Operation Green Cover",
+    "Operation Vanashuddhi",
+    "Operation Nirmal"
+   ],
+   "a": 0,
+   "e": "Kerala announced 'Operation Weed Out' in collaboration with the Forest Department under the anti-drug drive 'Operation Toofan'.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "1428a67eb8",
+   "cat": "kerala",
+   "q": "In December 2026, authorities announced the introduction of QR code-based online 'Green Passes' at the Pothundy check post for tourists visiting which destination in Kerala?",
+   "o": [
+    "Nelliyampathy",
+    "Gavi",
+    "Munnar",
+    "Ranipuram"
+   ],
+   "a": 0,
+   "e": "Online Green Passes via QR code at Pothundy check post were introduced to streamline entry to Nelliyampathy.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "b4be3f97cb",
+   "cat": "kerala",
+   "q": "Which district of Kerala was preparing to host the 65th State School Arts Festival, as reported in December 2026?",
+   "o": [
+    "Ernakulam",
+    "Kozhikode",
+    "Kollam",
+    "Thrissur"
+   ],
+   "a": 0,
+   "e": "Ernakulam was making preparations to host the 65th State School Arts Festival.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "6fcf8d5973",
+   "cat": "kerala",
+   "q": "In December 2026, Sree Narayana Guru Open University (SGOU) signed an MoU for skill-based vocational training and start-up incubation support with the Innovation Foundation of which university?",
+   "o": [
+    "Mahatma Gandhi University",
+    "University of Kerala",
+    "University of Calicut",
+    "Kannur University"
+   ],
+   "a": 0,
+   "e": "SGOU signed an MoU with the MG University Innovation Foundation (MGUIF) to provide skill-based vocational training and start-up support.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "1e24831f17",
+   "cat": "kerala",
+   "q": "In December 2026, the Syndicate of which university in Kerala approved the 'Mission ASCENT' project?",
+   "o": [
+    "University of Calicut",
+    "Kerala University of Fisheries and Ocean Studies",
+    "APJ Abdul Kalam Technological University",
+    "Cochin University of Science and Technology"
+   ],
+   "a": 0,
+   "e": "The Calicut University Syndicate approved the 'Mission ASCENT' project.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "ee38ac0700",
+   "cat": "india",
+   "q": "In December 2026, the Centre constituted a Delimitation Commission and appointed which former Supreme Court judge as its chairperson?",
+   "o": [
+    "Satish Chandra Sharma",
+    "Sanjay Kishan Kaul",
+    "Uday Umesh Lalit",
+    "Dinesh Maheshwari"
+   ],
+   "a": 0,
+   "e": "Former Supreme Court judge Satish Chandra Sharma was appointed chairperson of the Delimitation Commission constituted by the Centre in December 2026.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "7024aa8d36",
+   "cat": "india",
+   "q": "According to the framework of the Delimitation Commission constituted in December 2026, how many Lok Sabha members and MLAs from each State are to be nominated as associate members?",
+   "o": [
+    "Three Lok Sabha members and three MLAs",
+    "Five Lok Sabha members and five MLAs",
+    "Two Lok Sabha members and four MLAs",
+    "Seven Lok Sabha members and seven MLAs"
+   ],
+   "a": 1,
+   "e": "Five Lok Sabha members and five MLAs from each State will serve as associate members to assist the Commission without voting rights.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "61e7fcc7d3",
+   "cat": "india",
+   "q": "In December 2026, the Bihar Cabinet gave its approval for the establishment of Licchavi University in which district?",
+   "o": [
+    "Nalanda",
+    "Gaya",
+    "Vaishali",
+    "Patna"
+   ],
+   "a": 2,
+   "e": "The Bihar Cabinet cleared the proposal to establish Licchavi University in Vaishali district during its meeting in December 2026.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "4076f234c8",
+   "cat": "india",
+   "q": "In December 2026, Karnataka Power Corporation Limited (KPCL) partnered with JSW to establish a 1,600 MW thermal power plant in which State?",
+   "o": [
+    "Odisha",
+    "Jharkhand",
+    "Madhya Pradesh",
+    "Chhattisgarh"
+   ],
+   "a": 3,
+   "e": "KPCL partnered with JSW to establish a ₹19,200-crore, 1,600 MW supercritical thermal power plant at Godhna in Chhattisgarh.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "5a552ad82d",
+   "cat": "world",
+   "q": "In December 2026, reports on political developments and West Bank settlement policies identified who as the new Prime Minister of Israel?",
+   "o": [
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Yair Lapid",
+    "Benny Gantz"
+   ],
+   "a": 0,
+   "e": "News reports in December 2026 identified Gadi Eisenkot as the new Prime Minister of Israel.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "c099c64b06",
+   "cat": "world",
+   "q": "In December 2026, China included the planned construction of a mega-dam on the Brahmaputra (Yarlung Tsangpo) river into which of its national Five-Year Plans?",
+   "o": [
+    "13th Five-Year Plan",
+    "14th Five-Year Plan",
+    "15th Five-Year Plan",
+    "16th Five-Year Plan"
+   ],
+   "a": 2,
+   "e": "Beijing included the Brahmaputra mega-dam project in China's 15th Five-Year Plan for renewable energy.",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "8743c733e6",
+   "cat": "world",
+   "q": "In December 2026, Bangladesh announced that it would open a private visa application centre from January 1, 2027, in which Indian city?",
+   "o": [
+    "Kolkata",
+    "Guwahati",
+    "Agartala",
+    "Siliguri"
+   ],
+   "a": 2,
+   "e": "Bangladesh announced the opening of a private visa application centre in Agartala starting January 1, 2027.",
+   "d": "2026-12-31"
   }
  ]
 }
