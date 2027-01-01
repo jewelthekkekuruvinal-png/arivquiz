@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "questions": [
   {
    "id": "432cfdf76d",
@@ -3430,6 +3430,216 @@
    "a": 2,
    "e": "Bangladesh announced the opening of a private visa application centre in Agartala starting January 1, 2027.",
    "d": "2026-12-31"
+  },
+  {
+   "id": "099dd92058",
+   "cat": "kerala",
+   "q": "In January 2027, who took charge as the new Acting Chairperson of the Kerala State Commission for the Protection of Child Rights?",
+   "o": [
+    "F. Wilson",
+    "Cicily Joseph",
+    "R. Nishanthini",
+    "M.B. Rajesh"
+   ],
+   "a": 0,
+   "e": "F. Wilson succeeded Cicily Joseph whose tenure as Acting Chairperson of the commission had ended.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "a09761dfe7",
+   "cat": "kerala",
+   "q": "In January 2027, the grand ritual Theyyam festival 'Perumkaliyattam' was set to be revived after a gap of nearly two decades at which town in Kerala?",
+   "o": [
+    "Vadakara",
+    "Payyanur",
+    "Thalassery",
+    "Kanhangad"
+   ],
+   "a": 1,
+   "e": "The Perumkaliyattam festival at Payyanur was organised to mark the revival of the ritual after nearly two decades.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "66172439ad",
+   "cat": "kerala",
+   "q": "As announced in January 2027, obtaining a digital access pass was made mandatory for mechanised boats operating in the Exclusive Economic Zone (EEZ) off the coast of which district?",
+   "o": [
+    "Ernakulam",
+    "Kollam",
+    "Kozhikode",
+    "Alappuzha"
+   ],
+   "a": 2,
+   "e": "A digital access pass was made mandatory for mechanised fishing vessels and large motorised boats off the Kozhikode coast.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "cdc4568f9d",
+   "cat": "kerala",
+   "q": "Under the green initiatives announced for the Kerala State School Arts Festival in January 2027, which campaign was launched to collect steel glasses and cut down disposable waste?",
+   "o": [
+    "'Steel First' initiative",
+    "'Donate a Glass' challenge",
+    "'Green Tumbler' mission",
+    "'Clean Sip' campaign"
+   ],
+   "a": 1,
+   "e": "The 'Donate a Glass' challenge was launched to encourage schoolchildren to contribute steel glasses and minimise disposable waste.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "a1a74a0133",
+   "cat": "kerala",
+   "q": "In January 2027, the newspaper-reading initiative 'Nattunanma' marked 20 years of promoting reading habits among students in which district of Kerala?",
+   "o": [
+    "Palakkad",
+    "Kozhikode",
+    "Kannur",
+    "Malappuram"
+   ],
+   "a": 3,
+   "e": "The Edappal-based organisation Nattunanma completed 20 years of its newspaper-reading mission in Malappuram.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "119317a8f7",
+   "cat": "india",
+   "q": "Which legislation received presidential assent in January 2027 to establish a statutory framework for the construction, operation, maintenance, and safety of high-speed railway systems in India?",
+   "o": [
+    "Railways (Amendment) Act",
+    "National High-Speed Rail Transit Act",
+    "Indian Railway Modernisation Act",
+    "Rapid Rail Corridors Act"
+   ],
+   "a": 0,
+   "e": "The Railways (Amendment) Act received presidential assent in January 2027, providing a legal framework for high-speed rail systems and penalising damage to railway property.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "a5d5538d0e",
+   "cat": "india",
+   "q": "In January 2027, P.C. Mody relinquished charge after serving since November 2021 in which key parliamentary position?",
+   "o": [
+    "Secretary General of Lok Sabha",
+    "Secretary General of Rajya Sabha",
+    "Chief Vigilance Commissioner",
+    "Comptroller and Auditor General of India"
+   ],
+   "a": 1,
+   "e": "Former IRS officer P.C. Mody relinquished his charge as the Secretary General of the Rajya Sabha in January 2027 after serving since November 2021.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "328d15e6d9",
+   "cat": "india",
+   "q": "In January 2027, which State government announced a clean energy project to install one lakh biogas plants, directly benefiting 'JEEVIKA Didis'?",
+   "o": [
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Bihar",
+    "Jharkhand"
+   ],
+   "a": 2,
+   "e": "The Bihar government announced an initiative in January 2027 to set up one lakh 2-cubic-metre biogas units costing ₹35,000 each to benefit JEEVIKA Didis.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "bdf94d5223",
+   "cat": "india",
+   "q": "In January 2027, which State announced that women from families where child marriage is detected will be excluded from the benefits of the flagship 'Subhadra' scheme?",
+   "o": [
+    "Odisha",
+    "West Bengal",
+    "Rajasthan",
+    "Assam"
+   ],
+   "a": 0,
+   "e": "The Odisha government decided that families involved in child marriage will not be considered eligible for the Subhadra scheme as part of a zero-tolerance approach.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "815081da6b",
+   "cat": "india",
+   "q": "In January 2027, who was conferred with the National Technological University Promotion Award for academic leadership and promoting green initiatives in the university system?",
+   "o": [
+    "M. Jagadesh Kumar",
+    "H. Sudarsana Rao",
+    "K. Sivan",
+    "G. Satheesh Reddy"
+   ],
+   "a": 1,
+   "e": "JNTUA Vice-Chancellor H. Sudarsana Rao was awarded the National Technological University Promotion Award for his efforts toward green initiatives and sustainable development.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "74e8ff3219",
+   "cat": "world",
+   "q": "In January 2027, who was announced as the acting United States Ambassador to the United Nations?",
+   "o": [
+    "Michael Waltz",
+    "Lee Zeldin",
+    "Marco Rubio",
+    "John Ratcliffe"
+   ],
+   "a": 1,
+   "e": "Lee Zeldin was announced as the acting U.S. Ambassador to the United Nations, replacing Michael Waltz.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "e5d92ed46a",
+   "cat": "world",
+   "q": "In January 2027, legislation was signed in the United States banning the sales of Chinese cars in the country for how many years?",
+   "o": [
+    "5 years",
+    "10 years",
+    "15 years",
+    "20 years"
+   ],
+   "a": 2,
+   "e": "U.S. President Donald Trump signed a bill banning Chinese car sales in the United States for 15 years on national security grounds.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "4ef181ee5f",
+   "cat": "world",
+   "q": "In January 2027, the United States increased import tariffs on passenger cars and car parts from Canada to what percentage?",
+   "o": [
+    "30%",
+    "35%",
+    "40%",
+    "50%"
+   ],
+   "a": 1,
+   "e": "The White House announced an increase in tariffs on passenger cars and automotive parts imported from Canada to 35% from 25%.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "5202b3293a",
+   "cat": "world",
+   "q": "In January 2027, António Guterres concluded his tenure as the Secretary-General of the United Nations after serving for how long?",
+   "o": [
+    "4 years",
+    "6 years",
+    "8 years",
+    "10 years"
+   ],
+   "a": 3,
+   "e": "António Guterres wrapped up a 10-year tenure as UN Secretary-General, having taken office in January 2017.",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "1151fa8c8a",
+   "cat": "world",
+   "q": "In January 2027, the United States widened its Section 232 tariffs to include which of the following commodities?",
+   "o": [
+    "Refined copper",
+    "Lithium carbonate",
+    "Crude petroleum",
+    "Enriched uranium"
+   ],
+   "a": 0,
+   "e": "The United States broadened its Section 232 tariffs to include refined copper.",
+   "d": "2027-01-01"
   }
  ]
 }
